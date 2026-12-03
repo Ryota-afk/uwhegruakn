@@ -1,0 +1,2054 @@
+[
+ {
+  "jp": "アシレーヌ",
+  "item": "Sitrus Berry",
+  "rank": 1,
+  "set": {
+   "species": "primarina",
+   "item": "sitrusberry",
+   "ability": "torrent",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 4,
+    "spd": 23,
+    "spe": 7
+   },
+   "moves": [
+    "sparklingaria",
+    "moonblast",
+    "encore",
+    "substitute"
+   ],
+   "level": 50
+  },
+  "count": 26
+ },
+ {
+  "jp": "ガラルヤドキング",
+  "item": "Shuca Berry",
+  "rank": 1,
+  "set": {
+   "species": "Slowking-Galar",
+   "item": "shucaberry",
+   "ability": "regenerator",
+   "nature": "Modest",
+   "evs": {
+    "hp": 31,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 3,
+    "spe": 0
+   },
+   "moves": [
+    "psychicnoise",
+    "sludgebomb",
+    "flamethrower",
+    "icebeam"
+   ],
+   "level": 50
+  },
+  "count": 7
+ },
+ {
+  "jp": "エースバーン",
+  "item": "Wide Lens",
+  "rank": 3,
+  "set": {
+   "species": "cinderace",
+   "item": "widelens",
+   "ability": "libero",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "pyroball",
+    "highjumpkick",
+    "gunkshot",
+    "suckerpunch"
+   ],
+   "level": 50
+  },
+  "count": 3
+ },
+ {
+  "jp": "ゲッコウガ",
+  "item": "Focus Sash",
+  "rank": 3,
+  "set": {
+   "species": "greninja",
+   "item": "focussash",
+   "ability": "torrent",
+   "nature": "Modest",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "darkpulse",
+    "surf",
+    "counter",
+    "watershuriken"
+   ],
+   "level": 50
+  },
+  "count": 3
+ },
+ {
+  "jp": "ブリジュラス",
+  "item": "Leftovers",
+  "rank": 3,
+  "set": {
+   "species": "archaludon",
+   "item": "leftovers",
+   "ability": "stamina",
+   "nature": "Bold",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 20,
+    "spa": 0,
+    "spd": 14,
+    "spe": 0
+   },
+   "moves": [
+    "dragonpulse",
+    "flashcannon",
+    "substitute",
+    "electroshot"
+   ],
+   "level": 50
+  },
+  "count": 9
+ },
+ {
+  "jp": "カバルドン",
+  "item": "Sitrus Berry",
+  "rank": 4,
+  "set": {
+   "species": "hippowdon",
+   "item": "sitrusberry",
+   "ability": "sandstream",
+   "nature": "Impish",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 2,
+    "spa": 0,
+    "spd": 32,
+    "spe": 0
+   },
+   "moves": [
+    "earthquake",
+    "stealthrock",
+    "yawn",
+    "whirlwind"
+   ],
+   "level": 50
+  },
+  "count": 18
+ },
+ {
+  "jp": "サーフゴー",
+  "item": "Choice Scarf",
+  "rank": 4,
+  "set": {
+   "species": "gholdengo",
+   "item": "choicescarf",
+   "ability": "goodasgold",
+   "nature": "Timid",
+   "evs": {
+    "hp": 1,
+    "atk": 0,
+    "def": 1,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "flashcannon",
+    "shadowball",
+    "thunderbolt",
+    "trick"
+   ],
+   "level": 50
+  },
+  "count": 8
+ },
+ {
+  "jp": "アシレーヌ",
+  "item": "Leftovers",
+  "rank": 4,
+  "set": {
+   "species": "primarina",
+   "item": "leftovers",
+   "ability": "liquidvoice",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 6,
+    "spa": 4,
+    "spd": 0,
+    "spe": 24
+   },
+   "moves": [
+    "moonblast",
+    "psychicnoise",
+    "aquajet",
+    "encore"
+   ],
+   "level": 50
+  },
+  "count": 6
+ },
+ {
+  "jp": "カバルドン",
+  "item": "Leftovers",
+  "rank": 7,
+  "set": {
+   "species": "hippowdon",
+   "item": "leftovers",
+   "ability": "sandstream",
+   "nature": "Careful",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 2,
+    "spa": 0,
+    "spd": 32,
+    "spe": 0
+   },
+   "moves": [
+    "slackoff",
+    "earthquake",
+    "icefang",
+    "yawn"
+   ],
+   "level": 50
+  },
+  "count": 14
+ },
+ {
+  "jp": "ガブリアス",
+  "item": "Sitrus Berry",
+  "rank": 7,
+  "set": {
+   "species": "garchomp",
+   "item": "sitrusberry",
+   "ability": "roughskin",
+   "nature": "Impish",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    "earthquake",
+    "dragontail",
+    "spikes",
+    "stealthrock"
+   ],
+   "level": 50
+  },
+  "count": 14
+ },
+ {
+  "jp": "アーマーガア",
+  "item": "Rocky Helmet",
+  "rank": 7,
+  "set": {
+   "species": "corviknight",
+   "item": "rockyhelmet",
+   "ability": "mirrorarmor",
+   "nature": "Relaxed",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 30,
+    "spa": 0,
+    "spd": 4,
+    "spe": 0
+   },
+   "moves": [
+    "bravebird",
+    "uturn",
+    "taunt",
+    "roost"
+   ],
+   "level": 50
+  },
+  "count": 19
+ },
+ {
+  "jp": "イエッサン",
+  "item": "Choice Scarf",
+  "rank": 7,
+  "set": {
+   "species": "Indeedee",
+   "item": "choicescarf",
+   "ability": "psychicsurge",
+   "nature": "Timid",
+   "evs": {
+    "hp": 8,
+    "atk": 0,
+    "def": 7,
+    "spa": 25,
+    "spd": 0,
+    "spe": 26
+   },
+   "moves": [
+    "expandingforce",
+    "mysticalfire",
+    "encore",
+    "trick"
+   ],
+   "level": 50
+  },
+  "count": 11
+ },
+ {
+  "jp": "イダイトウ",
+  "item": "Mystic Water",
+  "rank": 8,
+  "set": {
+   "species": "Basculegion",
+   "item": "mysticwater",
+   "ability": "adaptability",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 9,
+    "atk": 31,
+    "def": 7,
+    "spa": 0,
+    "spd": 19,
+    "spe": 0
+   },
+   "moves": [
+    "wavecrash",
+    "lastrespects",
+    "flipturn",
+    "aquajet"
+   ],
+   "level": 50
+  },
+  "count": 12
+ },
+ {
+  "jp": "マスカーニャ",
+  "item": "Life Orb",
+  "rank": 8,
+  "set": {
+   "species": "meowscarada",
+   "item": "lifeorb",
+   "ability": "protean",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    "thunderpunch",
+    "foulplay",
+    "suckerpunch",
+    "tripleaxel"
+   ],
+   "level": 50
+  },
+  "count": 8
+ },
+ {
+  "jp": "ブリジュラス",
+  "item": "Sitrus Berry",
+  "rank": 8,
+  "set": {
+   "species": "archaludon",
+   "item": "sitrusberry",
+   "ability": "stamina",
+   "nature": "Bold",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 5,
+    "spa": 5,
+    "spd": 22,
+    "spe": 2
+   },
+   "moves": [
+    "dracometeor",
+    "dragontail",
+    "thunderbolt",
+    "stealthrock"
+   ],
+   "level": 50
+  },
+  "count": 16
+ },
+ {
+  "jp": "ガブリアス",
+  "item": "Focus Sash",
+  "rank": 12,
+  "set": {
+   "species": "garchomp",
+   "item": "focussash",
+   "ability": "roughskin",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 2,
+    "spe": 32
+   },
+   "moves": [
+    "earthquake",
+    "rocktomb",
+    "dragontail",
+    "stealthrock"
+   ],
+   "level": 50
+  },
+  "count": 20
+ },
+ {
+  "jp": "サーフゴー",
+  "item": "Air Balloon",
+  "rank": 12,
+  "set": {
+   "species": "gholdengo",
+   "item": "airballoon",
+   "ability": "goodasgold",
+   "nature": "Calm",
+   "evs": {
+    "hp": 31,
+    "atk": 0,
+    "def": 11,
+    "spa": 0,
+    "spd": 20,
+    "spe": 4
+   },
+   "moves": [
+    "shadowball",
+    "focusblast",
+    "nastyplot",
+    "recover"
+   ],
+   "level": 50
+  },
+  "count": 15
+ },
+ {
+  "jp": "ブラッキー",
+  "item": "Leftovers",
+  "rank": 12,
+  "set": {
+   "species": "umbreon",
+   "item": "leftovers",
+   "ability": "synchronize",
+   "nature": "Bold",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    "foulplay",
+    "toxic",
+    "roar",
+    "moonlight"
+   ],
+   "level": 50
+  },
+  "count": 19
+ },
+ {
+  "jp": "ウルガモス",
+  "item": "Focus Sash",
+  "rank": 13,
+  "set": {
+   "species": "volcarona",
+   "item": "focussash",
+   "ability": "swarm",
+   "nature": "Modest",
+   "evs": {
+    "hp": 1,
+    "atk": 0,
+    "def": 1,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "fierydance",
+    "bugbuzz",
+    "quiverdance",
+    "psychic"
+   ],
+   "level": 50
+  },
+  "count": 4
+ },
+ {
+  "jp": "ブリジュラス",
+  "item": "Choice Scarf",
+  "rank": 13,
+  "set": {
+   "species": "archaludon",
+   "item": "choicescarf",
+   "ability": "sturdy",
+   "nature": "Modest",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "thunderbolt",
+    "flashcannon",
+    "dracometeor",
+    "darkpulse"
+   ],
+   "level": 50
+  },
+  "count": 5
+ },
+ {
+  "jp": "ミミッキュ",
+  "item": "Scope Lens",
+  "rank": 13,
+  "set": {
+   "species": "mimikyu",
+   "item": "scopelens",
+   "ability": "disguise",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 29,
+    "atk": 30,
+    "def": 7,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "moves": [
+    "playrough",
+    "shadowclaw",
+    "shadowsneak",
+    "swordsdance"
+   ],
+   "level": 50
+  },
+  "count": 3
+ },
+ {
+  "jp": "キラフロル",
+  "item": "Focus Sash",
+  "rank": 16,
+  "set": {
+   "species": "glimmora",
+   "item": "focussash",
+   "ability": "toxicdebris",
+   "nature": "Timid",
+   "evs": {
+    "hp": 1,
+    "atk": 0,
+    "def": 1,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "sludgebomb",
+    "mudshot",
+    "toxicspikes",
+    "stealthrock"
+   ],
+   "level": 50
+  },
+  "count": 10
+ },
+ {
+  "jp": "ガブリアス",
+  "item": "Choice Scarf",
+  "rank": 22,
+  "set": {
+   "species": "garchomp",
+   "item": "choicescarf",
+   "ability": "roughskin",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 0,
+    "atk": 31,
+    "def": 3,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "earthquake",
+    "outrage",
+    "rocktomb",
+    "fireblast"
+   ],
+   "level": 50
+  },
+  "count": 22
+ },
+ {
+  "jp": "セグレイブ",
+  "item": "Focus Sash",
+  "rank": 22,
+  "set": {
+   "species": "baxcalibur",
+   "item": "focussash",
+   "ability": "thermalexchange",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    "glaiverush",
+    "iciclecrash",
+    "earthquake",
+    "swordsdance"
+   ],
+   "level": 50
+  },
+  "count": 4
+ },
+ {
+  "jp": "カビゴン",
+  "item": "Leftovers",
+  "rank": 24,
+  "set": {
+   "species": "snorlax",
+   "item": "leftovers",
+   "ability": "immunity",
+   "nature": "Relaxed",
+   "evs": {
+    "hp": 28,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 6,
+    "spe": 0
+   },
+   "moves": [
+    "protect",
+    "earthquake",
+    "icebeam",
+    "yawn"
+   ],
+   "level": 50
+  },
+  "count": 4
+ },
+ {
+  "jp": "ガブリアス",
+  "item": "Rocky Helmet",
+  "rank": 24,
+  "set": {
+   "species": "garchomp",
+   "item": "rockyhelmet",
+   "ability": "roughskin",
+   "nature": "Impish",
+   "evs": {
+    "hp": 10,
+    "atk": 0,
+    "def": 27,
+    "spa": 0,
+    "spd": 0,
+    "spe": 29
+   },
+   "moves": [
+    "earthquake",
+    "dragontail",
+    "flamethrower",
+    "stealthrock"
+   ],
+   "level": 50
+  },
+  "count": 5
+ },
+ {
+  "jp": "ハッサム",
+  "item": "Rocky Helmet",
+  "rank": 25,
+  "set": {
+   "species": "scizor",
+   "item": "rockyhelmet",
+   "ability": "technician",
+   "nature": "Brave",
+   "evs": {
+    "hp": 32,
+    "atk": 1,
+    "def": 32,
+    "spa": 0,
+    "spd": 1,
+    "spe": 0
+   },
+   "moves": [
+    "bulletpunch",
+    "knockoff",
+    "roost",
+    "uturn"
+   ],
+   "level": 50
+  },
+  "count": 6
+ },
+ {
+  "jp": "ミミッキュ",
+  "item": "Life Orb",
+  "rank": 25,
+  "set": {
+   "species": "mimikyu",
+   "item": "lifeorb",
+   "ability": "disguise",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 9,
+    "atk": 32,
+    "def": 25,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "moves": [
+    "shadowsneak",
+    "playrough",
+    "drainpunch",
+    "curse"
+   ],
+   "level": 50
+  },
+  "count": 43
+ },
+ {
+  "jp": "ウォッシュロトム",
+  "item": "Leftovers",
+  "rank": 31,
+  "set": {
+   "species": "Rotom-Wash",
+   "item": "leftovers",
+   "ability": "levitate",
+   "nature": "Bold",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 14,
+    "spa": 0,
+    "spd": 20,
+    "spe": 0
+   },
+   "moves": [
+    "hydropump",
+    "voltswitch",
+    "willowisp",
+    "painsplit"
+   ],
+   "level": 50
+  },
+  "count": 6
+ },
+ {
+  "jp": "ヒスイヌメルゴン",
+  "item": "Shuca Berry",
+  "rank": 39,
+  "set": {
+   "species": "Goodra-Hisui",
+   "item": "shucaberry",
+   "ability": "gooey",
+   "nature": "Quiet",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 2,
+    "spa": 32,
+    "spd": 0,
+    "spe": 0
+   },
+   "moves": [
+    "heavyslam",
+    "flamethrower",
+    "icebeam",
+    "thunderbolt"
+   ],
+   "level": 50
+  },
+  "count": 3
+ },
+ {
+  "jp": "ガブリアス",
+  "item": "Haban Berry",
+  "rank": 42,
+  "set": {
+   "species": "garchomp",
+   "item": "habanberry",
+   "ability": "roughskin",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 28,
+    "atk": 11,
+    "def": 0,
+    "spa": 0,
+    "spd": 10,
+    "spe": 17
+   },
+   "moves": [
+    "scaleshot",
+    "earthquake",
+    "rocktomb",
+    "stealthrock"
+   ],
+   "level": 50
+  },
+  "count": 10
+ },
+ {
+  "jp": "ガブリアス",
+  "item": "Lum Berry",
+  "rank": 47,
+  "set": {
+   "species": "garchomp",
+   "item": "lumberry",
+   "ability": "roughskin",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "scaleshot",
+    "earthquake",
+    "thunderfang",
+    "swordsdance"
+   ],
+   "level": 50
+  },
+  "count": 5
+ },
+ {
+  "jp": "ゲンガー",
+  "item": "Focus Sash",
+  "rank": 47,
+  "set": {
+   "species": "gengar",
+   "item": "focussash",
+   "ability": "cursedbody",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "shadowball",
+    "sludgewave",
+    "icywind",
+    "thunderwave"
+   ],
+   "level": 50
+  },
+  "count": 5
+ },
+ {
+  "jp": "ドリュウズ",
+  "item": "Air Balloon",
+  "rank": 51,
+  "set": {
+   "species": "excadrill",
+   "item": "airballoon",
+   "ability": "sandrush",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 9,
+    "spa": 0,
+    "spd": 0,
+    "spe": 25
+   },
+   "moves": [
+    "horndrill",
+    "ironhead",
+    "earthquake",
+    "rockslide"
+   ],
+   "level": 50
+  },
+  "count": 3
+ },
+ {
+  "jp": "バンギラス",
+  "item": "Smooth Rock",
+  "rank": 51,
+  "set": {
+   "species": "tyranitar",
+   "item": "smoothrock",
+   "ability": "sandstream",
+   "nature": "Careful",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 2,
+    "spa": 0,
+    "spd": 32,
+    "spe": 0
+   },
+   "moves": [
+    "knockoff",
+    "stealthrock",
+    "icepunch",
+    "rocktomb"
+   ],
+   "level": 50
+  },
+  "count": 7
+ },
+ {
+  "jp": "オーロンゲ",
+  "item": "Light Clay",
+  "rank": 56,
+  "set": {
+   "species": "grimmsnarl",
+   "item": "lightclay",
+   "ability": "prankster",
+   "nature": "Careful",
+   "evs": {
+    "hp": 31,
+    "atk": 0,
+    "def": 24,
+    "spa": 0,
+    "spd": 10,
+    "spe": 1
+   },
+   "moves": [
+    "spiritbreak",
+    "taunt",
+    "reflect",
+    "lightscreen"
+   ],
+   "level": 50
+  },
+  "count": 9
+ },
+ {
+  "jp": "イダイトウ",
+  "item": "Life Orb",
+  "rank": 56,
+  "set": {
+   "species": "Basculegion",
+   "item": "lifeorb",
+   "ability": "adaptability",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 11,
+    "spa": 0,
+    "spd": 0,
+    "spe": 23
+   },
+   "moves": [
+    "wavecrash",
+    "lastrespects",
+    "aquajet",
+    "agility"
+   ],
+   "level": 50
+  },
+  "count": 4
+ },
+ {
+  "jp": "ブリジュラス",
+  "item": "Air Balloon",
+  "rank": 59,
+  "set": {
+   "species": "archaludon",
+   "item": "airballoon",
+   "ability": "stamina",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 15,
+    "spd": 8,
+    "spe": 11
+   },
+   "moves": [
+    "dragonpulse",
+    "flashcannon",
+    "substitute",
+    "electroshot"
+   ],
+   "level": 50
+  },
+  "count": 4
+ },
+ {
+  "jp": "イダイトウ",
+  "item": "Choice Scarf",
+  "rank": 59,
+  "set": {
+   "species": "Basculegion",
+   "item": "choicescarf",
+   "ability": "adaptability",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    "wavecrash",
+    "lastrespects",
+    "flipturn",
+    "aquajet"
+   ],
+   "level": 50
+  },
+  "count": 12
+ },
+ {
+  "jp": "ヒートロトム",
+  "item": "Leftovers",
+  "rank": 63,
+  "set": {
+   "species": "Rotom-Heat",
+   "item": "leftovers",
+   "ability": "levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 7,
+    "spa": 13,
+    "spd": 7,
+    "spe": 7
+   },
+   "moves": [
+    "thunderbolt",
+    "overheat",
+    "nastyplot",
+    "protect"
+   ],
+   "level": 50
+  },
+  "count": 4
+ },
+ {
+  "jp": "ブリジュラス",
+  "item": "White Herb",
+  "rank": 65,
+  "set": {
+   "species": "archaludon",
+   "item": "whiteherb",
+   "ability": "sturdy",
+   "nature": "Modest",
+   "evs": {
+    "hp": 22,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 10,
+    "spe": 2
+   },
+   "moves": [
+    "dracometeor",
+    "steelbeam",
+    "roar",
+    "stealthrock"
+   ],
+   "level": 50
+  },
+  "count": 6
+ },
+ {
+  "jp": "ドリュウズ",
+  "item": "Life Orb",
+  "rank": 68,
+  "set": {
+   "species": "excadrill",
+   "item": "lifeorb",
+   "ability": "sandrush",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 8,
+    "spa": 0,
+    "spd": 0,
+    "spe": 26
+   },
+   "moves": [
+    "ironhead",
+    "earthquake",
+    "rockslide",
+    "swordsdance"
+   ],
+   "level": 50
+  },
+  "count": 7
+ },
+ {
+  "jp": "カバルドン",
+  "item": "Rocky Helmet",
+  "rank": 74,
+  "set": {
+   "species": "hippowdon",
+   "item": "rockyhelmet",
+   "ability": "sandstream",
+   "nature": "Impish",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 22,
+    "spa": 0,
+    "spd": 12,
+    "spe": 0
+   },
+   "moves": [
+    "earthquake",
+    "yawn",
+    "icefang",
+    "slackoff"
+   ],
+   "level": 50
+  },
+  "count": 16
+ },
+ {
+  "jp": "ヒスイダイケンキ",
+  "item": "Black Glasses",
+  "rank": 74,
+  "set": {
+   "species": "Samurott-Hisui",
+   "item": "blackglasses",
+   "ability": "sharpness",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 20,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 2,
+    "spe": 12
+   },
+   "moves": [
+    "ceaselessedge",
+    "sacredsword",
+    "encore",
+    "suckerpunch"
+   ],
+   "level": 50
+  },
+  "count": 5
+ },
+ {
+  "jp": "ドヒドイデ",
+  "item": "Leftovers",
+  "rank": 74,
+  "set": {
+   "species": "toxapex",
+   "item": "leftovers",
+   "ability": "regenerator",
+   "nature": "Calm",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 14,
+    "spa": 0,
+    "spd": 20,
+    "spe": 0
+   },
+   "moves": [
+    "toxic",
+    "infestation",
+    "haze",
+    "recover"
+   ],
+   "level": 50
+  },
+  "count": 9
+ },
+ {
+  "jp": "アローラキュウコン",
+  "item": "Light Clay",
+  "rank": 87,
+  "set": {
+   "species": "Ninetales-Alola",
+   "item": "lightclay",
+   "ability": "snowwarning",
+   "nature": "Timid",
+   "evs": {
+    "hp": 31,
+    "atk": 0,
+    "def": 9,
+    "spa": 0,
+    "spd": 0,
+    "spe": 26
+   },
+   "moves": [
+    "blizzard",
+    "freezedry",
+    "encore",
+    "auroraveil"
+   ],
+   "level": 50
+  },
+  "count": 7
+ },
+ {
+  "jp": "ギルガルド",
+  "item": "Leftovers",
+  "rank": 90,
+  "set": {
+   "species": "Aegislash",
+   "item": "leftovers",
+   "ability": "stancechange",
+   "nature": "Brave",
+   "evs": {
+    "hp": 32,
+    "atk": 10,
+    "def": 0,
+    "spa": 0,
+    "spd": 24,
+    "spe": 0
+   },
+   "moves": [
+    "poltergeist",
+    "shadowsneak",
+    "kingsshield",
+    "swordsdance"
+   ],
+   "level": 50
+  },
+  "count": 3
+ },
+ {
+  "jp": "マスカーニャ",
+  "item": "Focus Sash",
+  "rank": 90,
+  "set": {
+   "species": "meowscarada",
+   "item": "focussash",
+   "ability": "overgrow",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "knockoff",
+    "taunt",
+    "toxicspikes",
+    "leechseed"
+   ],
+   "level": 50
+  },
+  "count": 6
+ },
+ {
+  "jp": "サーフゴー",
+  "item": "Leftovers",
+  "rank": 93,
+  "set": {
+   "species": "gholdengo",
+   "item": "leftovers",
+   "ability": "goodasgold",
+   "nature": "Calm",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 1,
+    "spa": 1,
+    "spd": 29,
+    "spe": 3
+   },
+   "moves": [
+    "makeitrain",
+    "shadowball",
+    "nastyplot",
+    "recover"
+   ],
+   "level": 50
+  },
+  "count": 9
+ },
+ {
+  "jp": "アシレーヌ",
+  "item": "Chesto Berry",
+  "rank": 93,
+  "set": {
+   "species": "primarina",
+   "item": "chestoberry",
+   "ability": "torrent",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 2,
+    "spd": 0,
+    "spe": 0
+   },
+   "moves": [
+    "moonblast",
+    "sparklingaria",
+    "rest",
+    "calmmind"
+   ],
+   "level": 50
+  },
+  "count": 7
+ },
+ {
+  "jp": "ゴリランダー",
+  "item": "Lum Berry",
+  "rank": 93,
+  "set": {
+   "species": "rillaboom",
+   "item": "lumberry",
+   "ability": "grassysurge",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 31,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 3
+   },
+   "moves": [
+    "drumbeating",
+    "highhorsepower",
+    "grassyglide",
+    "swordsdance"
+   ],
+   "level": 50
+  },
+  "count": 3
+ },
+ {
+  "jp": "ヒスイダイケンキ",
+  "item": "Lum Berry",
+  "rank": 95,
+  "set": {
+   "species": "Samurott-Hisui",
+   "item": "lumberry",
+   "ability": "sharpness",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 22,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 12
+   },
+   "moves": [
+    "ceaselessedge",
+    "aquacutter",
+    "suckerpunch",
+    "encore"
+   ],
+   "level": 50
+  },
+  "count": 4
+ },
+ {
+  "jp": "カバルドン",
+  "item": "Smooth Rock",
+  "rank": 101,
+  "set": {
+   "species": "hippowdon",
+   "item": "smoothrock",
+   "ability": "sandstream",
+   "nature": "Careful",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 1,
+    "spa": 0,
+    "spd": 32,
+    "spe": 1
+   },
+   "moves": [
+    "earthquake",
+    "yawn",
+    "stealthrock",
+    "stoneedge"
+   ],
+   "level": 50
+  },
+  "count": 3
+ },
+ {
+  "jp": "ゴリランダー",
+  "item": "Miracle Seed",
+  "rank": 118,
+  "set": {
+   "species": "rillaboom",
+   "item": "miracleseed",
+   "ability": "grassysurge",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 30,
+    "atk": 26,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 10
+   },
+   "moves": [
+    "grassyglide",
+    "uturn",
+    "superpower",
+    "drumbeating"
+   ],
+   "level": 50
+  },
+  "count": 5
+ },
+ {
+  "jp": "ヒートロトム",
+  "item": "Rocky Helmet",
+  "rank": 124,
+  "set": {
+   "species": "Rotom-Heat",
+   "item": "rockyhelmet",
+   "ability": "levitate",
+   "nature": "Bold",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 23,
+    "spa": 0,
+    "spd": 11,
+    "spe": 0
+   },
+   "moves": [
+    "overheat",
+    "voltswitch",
+    "foulplay",
+    "painsplit"
+   ],
+   "level": 50
+  },
+  "count": 5
+ },
+ {
+  "jp": "イエッサン",
+  "item": "Focus Sash",
+  "rank": 127,
+  "set": {
+   "species": "Indeedee",
+   "item": "focussash",
+   "ability": "psychicsurge",
+   "nature": "Modest",
+   "evs": {
+    "hp": 24,
+    "atk": 0,
+    "def": 10,
+    "spa": 32,
+    "spd": 0,
+    "spe": 0
+   },
+   "moves": [
+    "expandingforce",
+    "dazzlinggleam",
+    "encore",
+    "trickroom"
+   ],
+   "level": 50
+  },
+  "count": 6
+ },
+ {
+  "jp": "サザンドラ",
+  "item": "Choice Scarf",
+  "rank": 133,
+  "set": {
+   "species": "hydreigon",
+   "item": "choicescarf",
+   "ability": "levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "darkpulse",
+    "dracometeor",
+    "flamethrower",
+    "uturn"
+   ],
+   "level": 50
+  },
+  "count": 5
+ },
+ {
+  "jp": "ヒートロトム",
+  "item": "Chesto Berry",
+  "rank": 136,
+  "set": {
+   "species": "Rotom-Heat",
+   "item": "chestoberry",
+   "ability": "levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 1,
+    "spa": 15,
+    "spd": 9,
+    "spe": 9
+   },
+   "moves": [
+    "overheat",
+    "thunderbolt",
+    "rest",
+    "nastyplot"
+   ],
+   "level": 50
+  },
+  "count": 4
+ },
+ {
+  "jp": "ウルガモス",
+  "item": "Sitrus Berry",
+  "rank": 140,
+  "set": {
+   "species": "volcarona",
+   "item": "sitrusberry",
+   "ability": "flamebody",
+   "nature": "Timid",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 12,
+    "spa": 1,
+    "spd": 0,
+    "spe": 21
+   },
+   "moves": [
+    "fierydance",
+    "bugbuzz",
+    "quiverdance",
+    "morningsun"
+   ],
+   "level": 50
+  },
+  "count": 7
+ },
+ {
+  "jp": "アーマーガア",
+  "item": "Leftovers",
+  "rank": 146,
+  "set": {
+   "species": "corviknight",
+   "item": "leftovers",
+   "ability": "pressure",
+   "nature": "Careful",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 25,
+    "spe": 9
+   },
+   "moves": [
+    "bravebird",
+    "bulkup",
+    "taunt",
+    "roost"
+   ],
+   "level": 50
+  },
+  "count": 3
+ },
+ {
+  "jp": "イダイトウ",
+  "item": "Spell Tag",
+  "rank": 154,
+  "set": {
+   "species": "Basculegion",
+   "item": "spelltag",
+   "ability": "adaptability",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 16,
+    "spa": 0,
+    "spd": 0,
+    "spe": 18
+   },
+   "moves": [
+    "lastrespects",
+    "aquajet",
+    "agility",
+    "substitute"
+   ],
+   "level": 50
+  },
+  "count": 9
+ },
+ {
+  "jp": "パーモット",
+  "item": "Focus Sash",
+  "rank": 154,
+  "set": {
+   "species": "pawmot",
+   "item": "focussash",
+   "ability": "voltabsorb",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 32,
+    "spe": 32
+   },
+   "moves": [
+    "revivalblessing",
+    "nuzzle",
+    "closecombat",
+    "encore"
+   ],
+   "level": 50
+  },
+  "count": 6
+ },
+ {
+  "jp": "ドドゲザン",
+  "item": "Black Glasses",
+  "rank": 160,
+  "set": {
+   "species": "kingambit",
+   "item": "blackglasses",
+   "ability": "supremeoverlord",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 10,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 24
+   },
+   "moves": [
+    "kowtowcleave",
+    "ironhead",
+    "suckerpunch",
+    "swordsdance"
+   ],
+   "level": 50
+  },
+  "count": 6
+ },
+ {
+  "jp": "アシレーヌ",
+  "item": "Focus Sash",
+  "rank": 175,
+  "set": {
+   "species": "primarina",
+   "item": "focussash",
+   "ability": "torrent",
+   "nature": "Modest",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "moonblast",
+    "sparklingaria",
+    "aquajet",
+    "encore"
+   ],
+   "level": 50
+  },
+  "count": 4
+ },
+ {
+  "jp": "ギャラドス",
+  "item": "Rocky Helmet",
+  "rank": 197,
+  "set": {
+   "species": "gyarados",
+   "item": "rockyhelmet",
+   "ability": "intimidate",
+   "nature": "Impish",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 31,
+    "spa": 0,
+    "spd": 0,
+    "spe": 3
+   },
+   "moves": [
+    "powerwhip",
+    "avalanche",
+    "dragontail",
+    "taunt"
+   ],
+   "level": 50
+  },
+  "count": 3
+ },
+ {
+  "jp": "ギルガルド",
+  "item": "Focus Sash",
+  "rank": 198,
+  "set": {
+   "species": "Aegislash",
+   "item": "focussash",
+   "ability": "stancechange",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "poltergeist",
+    "closecombat",
+    "shadowsneak",
+    "swordsdance"
+   ],
+   "level": 50
+  },
+  "count": 4
+ },
+ {
+  "jp": "スコヴィラン",
+  "item": "Leftovers",
+  "rank": 203,
+  "set": {
+   "species": "scovillain",
+   "item": "leftovers",
+   "ability": "moody",
+   "nature": "Timid",
+   "evs": {
+    "hp": 5,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 18,
+    "spe": 11
+   },
+   "moves": [
+    "flamethrower",
+    "protect",
+    "leechseed",
+    "substitute"
+   ],
+   "level": 50
+  },
+  "count": 4
+ },
+ {
+  "jp": "ペリッパー",
+  "item": "Damp Rock",
+  "rank": 231,
+  "set": {
+   "species": "pelipper",
+   "item": "damprock",
+   "ability": "drizzle",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 3,
+    "spa": 15,
+    "spd": 16,
+    "spe": 0
+   },
+   "moves": [
+    "surf",
+    "hurricane",
+    "icebeam",
+    "uturn"
+   ],
+   "level": 50
+  },
+  "count": 3
+ },
+ {
+  "jp": "アシレーヌ",
+  "item": "Choice Scarf",
+  "rank": 231,
+  "set": {
+   "species": "primarina",
+   "item": "choicescarf",
+   "ability": "torrent",
+   "nature": "Timid",
+   "evs": {
+    "hp": 10,
+    "atk": 0,
+    "def": 1,
+    "spa": 24,
+    "spd": 1,
+    "spe": 30
+   },
+   "moves": [
+    "sparklingaria",
+    "moonblast",
+    "energyball",
+    "flipturn"
+   ],
+   "level": 50
+  },
+  "count": 3
+ },
+ {
+  "jp": "ヒスイヌメルゴン",
+  "item": "Leftovers",
+  "rank": 263,
+  "set": {
+   "species": "Goodra-Hisui",
+   "item": "leftovers",
+   "ability": "sapsipper",
+   "nature": "Sassy",
+   "evs": {
+    "hp": 32,
+    "atk": 11,
+    "def": 0,
+    "spa": 3,
+    "spd": 20,
+    "spe": 0
+   },
+   "moves": [
+    "heavyslam",
+    "dragontail",
+    "icebeam",
+    "flamethrower"
+   ],
+   "level": 50
+  },
+  "count": 5
+ },
+ {
+  "jp": "ミミッキュ",
+  "item": "Rocky Helmet",
+  "rank": 271,
+  "set": {
+   "species": "mimikyu",
+   "item": "rockyhelmet",
+   "ability": "disguise",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 2,
+    "def": 32,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "moves": [
+    "playrough",
+    "shadowsneak",
+    "curse",
+    "willowisp"
+   ],
+   "level": 50
+  },
+  "count": 3
+ },
+ {
+  "jp": "キラフロル",
+  "item": "Choice Scarf",
+  "rank": 271,
+  "set": {
+   "species": "glimmora",
+   "item": "choicescarf",
+   "ability": "toxicdebris",
+   "nature": "Timid",
+   "evs": {
+    "hp": 1,
+    "atk": 0,
+    "def": 1,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "powergem",
+    "sludgebomb",
+    "earthpower",
+    "dazzlinggleam"
+   ],
+   "level": 50
+  },
+  "count": 3
+ },
+ {
+  "jp": "アシレーヌ",
+  "item": "Air Balloon",
+  "rank": 325,
+  "set": {
+   "species": "primarina",
+   "item": "airballoon",
+   "ability": "torrent",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 20,
+    "spa": 14,
+    "spd": 0,
+    "spe": 0
+   },
+   "moves": [
+    "sparklingaria",
+    "moonblast",
+    "flipturn",
+    "perishsong"
+   ],
+   "level": 50
+  },
+  "count": 3
+ },
+ {
+  "jp": "カイリュー",
+  "item": "Expert Belt",
+  "rank": 356,
+  "set": {
+   "species": "dragonite",
+   "item": "expertbelt",
+   "ability": "multiscale",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 3,
+    "spa": 0,
+    "spd": 0,
+    "spe": 30
+   },
+   "moves": [
+    "scaleshot",
+    "earthquake",
+    "thunderpunch",
+    "dragondance"
+   ],
+   "level": 50
+  },
+  "count": 4
+ },
+ {
+  "jp": "イエッサン",
+  "item": "Terrain Extender",
+  "rank": 521,
+  "set": {
+   "species": "Indeedee",
+   "item": "terrainextender",
+   "ability": "psychicsurge",
+   "nature": "Hasty",
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 2,
+    "spe": 32
+   },
+   "moves": [
+    "expandingforce",
+    "mysticalfire",
+    "healingwish",
+    "encore"
+   ],
+   "level": 50
+  },
+  "count": 4
+ },
+ {
+  "jp": "ヒスイヌメルゴン",
+  "item": "Expert Belt",
+  "rank": 601,
+  "set": {
+   "species": "Goodra-Hisui",
+   "item": "expertbelt",
+   "ability": "gooey",
+   "nature": "Modest",
+   "evs": {
+    "hp": 30,
+    "atk": 0,
+    "def": 12,
+    "spa": 22,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "flashcannon",
+    "icebeam",
+    "flamethrower",
+    "hydropump"
+   ],
+   "level": 50
+  },
+  "count": 3
+ }
+]

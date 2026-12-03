@@ -1,0 +1,1588 @@
+[
+ {
+  "kind": "item2",
+  "name": "Raichu（Assault Vest）",
+  "src": "決まり（gen9ランダム対戦「Fast Support」の持ち物の決まり）",
+  "set": {
+   "species": "Raichu",
+   "item": "Assault Vest",
+   "ability": "Lightning Rod",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Knock Off",
+    "Surf",
+    "Grass Knot",
+    "Thunderbolt"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Raichu（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Fast Support」の持ち物の決まり）",
+  "set": {
+   "species": "Raichu",
+   "item": "Choice Specs",
+   "ability": "Lightning Rod",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Alluring Voice",
+    "Surf",
+    "Focus Blast",
+    "Thunderbolt"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Arcanine-Hisui（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Arcanine-Hisui",
+   "item": "Choice Band",
+   "ability": "Rock Head",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Flare Blitz",
+    "Wild Charge",
+    "Head Smash",
+    "Extreme Speed"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Slowbro（Assault Vest）",
+  "src": "決まり（gen9ランダム対戦「AV Pivot」の持ち物の決まり）",
+  "set": {
+   "species": "Slowbro",
+   "item": "Assault Vest",
+   "ability": "Regenerator",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Future Sight",
+    "Psychic Noise",
+    "Scald",
+    "Body Press"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Gengar（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Wallbreaker」の持ち物の決まり）",
+  "set": {
+   "species": "Gengar",
+   "item": "Choice Specs",
+   "ability": "Cursed Body",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Shadow Ball",
+    "Focus Blast",
+    "Sludge Wave",
+    "Trick"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Flareon（Toxic Orb）",
+  "src": "決まり（gen9ランダム対戦「Setup Sweeper」の持ち物の決まり）",
+  "set": {
+   "species": "Flareon",
+   "item": "Toxic Orb",
+   "ability": "Guts",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Facade",
+    "Flare Blitz",
+    "Quick Attack",
+    "Trailblaze"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Typhlosion（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Typhlosion",
+   "item": "Choice Specs",
+   "ability": "Blaze",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Fire Blast",
+    "Scorching Sands",
+    "Eruption",
+    "Focus Blast"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Ampharos（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Wallbreaker」の持ち物の決まり）",
+  "set": {
+   "species": "Ampharos",
+   "item": "Choice Specs",
+   "ability": "Static",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Focus Blast",
+    "Thunderbolt",
+    "Dazzling Gleam",
+    "Volt Switch"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Ampharos（Assault Vest）",
+  "src": "決まり（gen9ランダム対戦「AV Pivot」の持ち物の決まり）",
+  "set": {
+   "species": "Ampharos",
+   "item": "Assault Vest",
+   "ability": "Static",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Volt Switch",
+    "Dazzling Gleam",
+    "Discharge",
+    "Focus Blast"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Politoed（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Politoed",
+   "item": "Choice Specs",
+   "ability": "Drizzle",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Focus Blast",
+    "Ice Beam",
+    "Weather Ball",
+    "Hydro Pump"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Slowking-Galar（Assault Vest）",
+  "src": "決まり（gen9ランダム対戦「AV Pivot」の持ち物の決まり）",
+  "set": {
+   "species": "Slowking-Galar",
+   "item": "Assault Vest",
+   "ability": "Regenerator",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Surf",
+    "Psychic Noise",
+    "Sludge Bomb",
+    "Future Sight"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Scizor（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Wallbreaker」の持ち物の決まり）",
+  "set": {
+   "species": "Scizor",
+   "item": "Choice Band",
+   "ability": "Technician",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "U-turn",
+    "Close Combat",
+    "Bullet Punch",
+    "Knock Off"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Heracross（Flame Orb）",
+  "src": "決まり（gen9ランダム対戦「Setup Sweeper」の持ち物の決まり）",
+  "set": {
+   "species": "Heracross",
+   "item": "Flame Orb",
+   "ability": "Guts",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Close Combat",
+    "Facade",
+    "Trailblaze",
+    "Knock Off"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Heracross（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Heracross",
+   "item": "Choice Band",
+   "ability": "Moxie",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Close Combat",
+    "Knock Off",
+    "Megahorn",
+    "Stone Edge"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Tyranitar（Weakness Policy）",
+  "src": "決まり（gen9ランダム対戦「Bulky Setup」の持ち物の決まり）",
+  "set": {
+   "species": "Tyranitar",
+   "item": "Weakness Policy",
+   "ability": "Sand Stream",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Stone Edge",
+    "Dragon Dance",
+    "Ice Punch",
+    "Knock Off"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Tyranitar（Assault Vest）",
+  "src": "決まり（gen9ランダム対戦「Bulky Support」の持ち物の決まり）",
+  "set": {
+   "species": "Tyranitar",
+   "item": "Assault Vest",
+   "ability": "Sand Stream",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Stone Edge",
+    "Earthquake",
+    "Dragon Tail",
+    "Knock Off"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Pelipper（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Wallbreaker」の持ち物の決まり）",
+  "set": {
+   "species": "Pelipper",
+   "item": "Choice Specs",
+   "ability": "Drizzle",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Hydro Pump",
+    "Hurricane",
+    "Weather Ball",
+    "U-turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Gardevoir（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Gardevoir",
+   "item": "Choice Specs",
+   "ability": "Trace",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Focus Blast",
+    "Mystical Fire",
+    "Moonblast",
+    "Psyshock"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Grumpig（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Bulky Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Grumpig",
+   "item": "Choice Specs",
+   "ability": "Thick Fat",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Focus Blast",
+    "Earth Power",
+    "Psyshock",
+    "Shadow Ball"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Flygon（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Flygon",
+   "item": "Choice Band",
+   "ability": "Levitate",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Outrage",
+    "U-turn",
+    "Earthquake",
+    "Stone Edge"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Zangoose（Toxic Orb）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Zangoose",
+   "item": "Toxic Orb",
+   "ability": "Toxic Boost",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Swords Dance",
+    "Knock Off",
+    "Quick Attack",
+    "Facade"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Latios（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Latios",
+   "item": "Choice Specs",
+   "ability": "Levitate",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Aura Sphere",
+    "Luster Purge",
+    "Flip Turn",
+    "Draco Meteor"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Staraptor（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Staraptor",
+   "item": "Choice Band",
+   "ability": "Reckless",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "U-turn",
+    "Brave Bird",
+    "Close Combat",
+    "Quick Attack"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Luxray（Flame Orb）",
+  "src": "決まり（gen9ランダム対戦「Setup Sweeper」の持ち物の決まり）",
+  "set": {
+   "species": "Luxray",
+   "item": "Flame Orb",
+   "ability": "Guts",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Trailblaze",
+    "Play Rough",
+    "Supercell Slam",
+    "Facade"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Lucario（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Lucario",
+   "item": "Choice Band",
+   "ability": "Justified",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Close Combat",
+    "Stone Edge",
+    "Meteor Mash",
+    "Extreme Speed"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Gliscor（Toxic Orb）",
+  "src": "決まり（gen9ランダム対戦「Fast Support」の持ち物の決まり）",
+  "set": {
+   "species": "Gliscor",
+   "item": "Toxic Orb",
+   "ability": "Poison Heal",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Toxic",
+    "Earthquake",
+    "Substitute",
+    "Protect"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Mamoswine（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Wallbreaker」の持ち物の決まり）",
+  "set": {
+   "species": "Mamoswine",
+   "item": "Choice Band",
+   "ability": "Thick Fat",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Ice Shard",
+    "Knock Off",
+    "Earthquake",
+    "Icicle Crash"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Porygon-Z（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Porygon-Z",
+   "item": "Choice Specs",
+   "ability": "Download",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Thunderbolt",
+    "Ice Beam",
+    "Tri Attack",
+    "Shadow Ball"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Gallade（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Gallade",
+   "item": "Choice Band",
+   "ability": "Sharpness",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Psycho Cut",
+    "Leaf Blade",
+    "Sacred Sword",
+    "Night Slash"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Samurott-Hisui（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Samurott-Hisui",
+   "item": "Choice Band",
+   "ability": "Sharpness",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Sucker Punch",
+    "Ceaseless Edge",
+    "Razor Shell",
+    "Flip Turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Excadrill（Assault Vest）",
+  "src": "決まり（gen9ランダム対戦「AV Pivot」の持ち物の決まり）",
+  "set": {
+   "species": "Excadrill",
+   "item": "Assault Vest",
+   "ability": "Mold Breaker",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Rapid Spin",
+    "Iron Head",
+    "Rock Slide",
+    "Earthquake"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Conkeldurr（Flame Orb）",
+  "src": "決まり（gen9ランダム対戦「Wallbreaker」の持ち物の決まり）",
+  "set": {
+   "species": "Conkeldurr",
+   "item": "Flame Orb",
+   "ability": "Guts",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Facade",
+    "Knock Off",
+    "Close Combat",
+    "Mach Punch"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Zoroark-Hisui（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Wallbreaker」の持ち物の決まり）",
+  "set": {
+   "species": "Zoroark-Hisui",
+   "item": "Choice Specs",
+   "ability": "Illusion",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Hyper Voice",
+    "Trick",
+    "Bitter Malice",
+    "Focus Blast"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Hydreigon（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Hydreigon",
+   "item": "Choice Specs",
+   "ability": "Levitate",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Dark Pulse",
+    "Draco Meteor",
+    "U-turn",
+    "Flash Cannon"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Terrakion（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Wallbreaker」の持ち物の決まり）",
+  "set": {
+   "species": "Terrakion",
+   "item": "Choice Band",
+   "ability": "Justified",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Stone Edge",
+    "Close Combat",
+    "Quick Attack",
+    "Earthquake"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Delphox（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Delphox",
+   "item": "Choice Specs",
+   "ability": "Blaze",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Fire Blast",
+    "Grass Knot",
+    "Focus Blast",
+    "Psyshock"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Greninja（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Greninja",
+   "item": "Choice Specs",
+   "ability": "Protean",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Grass Knot",
+    "Hydro Pump",
+    "U-turn",
+    "Dark Pulse"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Dragalge（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Bulky Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Dragalge",
+   "item": "Choice Specs",
+   "ability": "Adaptability",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Focus Blast",
+    "Flip Turn",
+    "Sludge Wave",
+    "Draco Meteor"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Dragalge（Assault Vest）",
+  "src": "決まり（gen9ランダム対戦「Bulky Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Dragalge",
+   "item": "Assault Vest",
+   "ability": "Adaptability",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Focus Blast",
+    "Sludge Wave",
+    "Dragon Tail",
+    "Draco Meteor"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Goodra-Hisui（Assault Vest）",
+  "src": "決まり（gen9ランダム対戦「AV Pivot」の持ち物の決まり）",
+  "set": {
+   "species": "Goodra-Hisui",
+   "item": "Assault Vest",
+   "ability": "Sap Sipper",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Hydro Pump",
+    "Heavy Slam",
+    "Draco Meteor",
+    "Knock Off"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Primarina（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Wallbreaker」の持ち物の決まり）",
+  "set": {
+   "species": "Primarina",
+   "item": "Choice Specs",
+   "ability": "Torrent",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Psychic",
+    "Flip Turn",
+    "Moonblast",
+    "Hydro Pump"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Rillaboom（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Wallbreaker」の持ち物の決まり）",
+  "set": {
+   "species": "Rillaboom",
+   "item": "Choice Band",
+   "ability": "Grassy Surge",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Grassy Glide",
+    "U-turn",
+    "Wood Hammer",
+    "Knock Off"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Cinderace（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Wallbreaker」の持ち物の決まり）",
+  "set": {
+   "species": "Cinderace",
+   "item": "Choice Band",
+   "ability": "Libero",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "High Jump Kick",
+    "Pyro Ball",
+    "U-turn",
+    "Gunk Shot"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Toxtricity（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Toxtricity",
+   "item": "Choice Specs",
+   "ability": "Punk Rock",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Sludge Wave",
+    "Boomburst",
+    "Volt Switch",
+    "Overdrive"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Hatterene（Assault Vest）",
+  "src": "決まり（gen9ランダム対戦「AV Pivot」の持ち物の決まり）",
+  "set": {
+   "species": "Hatterene",
+   "item": "Assault Vest",
+   "ability": "Magic Bounce",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Nuzzle",
+    "Draining Kiss",
+    "Mystical Fire",
+    "Psychic"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Dragapult（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Dragapult",
+   "item": "Choice Specs",
+   "ability": "Infiltrator",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "U-turn",
+    "Shadow Ball",
+    "Draco Meteor",
+    "Fire Blast"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Kleavor（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Bulky Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Kleavor",
+   "item": "Choice Band",
+   "ability": "Sharpness",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Close Combat",
+    "X-Scissor",
+    "Stone Axe",
+    "U-turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Basculegion（Assault Vest）",
+  "src": "決まり（gen9ランダム対戦「AV Pivot」の持ち物の決まり）",
+  "set": {
+   "species": "Basculegion",
+   "item": "Assault Vest",
+   "ability": "Adaptability",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Shadow Ball",
+    "Aqua Jet",
+    "Wave Crash",
+    "Flip Turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Sneasler（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Sneasler",
+   "item": "Choice Band",
+   "ability": "Poison Touch",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Throat Chop",
+    "Dire Claw",
+    "Close Combat",
+    "U-turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Meowscarada（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Fast Support」の持ち物の決まり）",
+  "set": {
+   "species": "Meowscarada",
+   "item": "Choice Band",
+   "ability": "Protean",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Triple Axel",
+    "Flower Trick",
+    "Knock Off",
+    "U-turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Squawkabilly（Flame Orb）",
+  "src": "決まり（gen9ランダム対戦「Wallbreaker」の持ち物の決まり）",
+  "set": {
+   "species": "Squawkabilly",
+   "item": "Flame Orb",
+   "ability": "Guts",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Facade",
+    "U-turn",
+    "Quick Attack",
+    "Brave Bird"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Squawkabilly-Blue（Flame Orb）",
+  "src": "決まり（gen9ランダム対戦「Wallbreaker」の持ち物の決まり）",
+  "set": {
+   "species": "Squawkabilly-Blue",
+   "item": "Flame Orb",
+   "ability": "Guts",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Quick Attack",
+    "Facade",
+    "U-turn",
+    "Brave Bird"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Grafaiai（Assault Vest）",
+  "src": "決まり（gen9ランダム対戦「AV Pivot」の持ち物の決まり）",
+  "set": {
+   "species": "Grafaiai",
+   "item": "Assault Vest",
+   "ability": "Poison Touch",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "U-turn",
+    "Super Fang",
+    "Knock Off",
+    "Gunk Shot"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Scovillain（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Scovillain",
+   "item": "Choice Specs",
+   "ability": "Chlorophyll",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Leaf Storm",
+    "Overheat",
+    "Energy Ball",
+    "Flamethrower"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Espathra（Choice Specs）",
+  "src": "決まり（gen9ランダム対戦「Wallbreaker」の持ち物の決まり）",
+  "set": {
+   "species": "Espathra",
+   "item": "Choice Specs",
+   "ability": "Speed Boost",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "U-turn",
+    "Dazzling Gleam",
+    "Lumina Crash",
+    "Shadow Ball"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Houndstone（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Bulky Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Houndstone",
+   "item": "Choice Band",
+   "ability": "Fluffy",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Shadow Sneak",
+    "Body Press",
+    "Trick",
+    "Poltergeist"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Houndstone（Assault Vest）",
+  "src": "決まり（gen9ランダム対戦「AV Pivot」の持ち物の決まり）",
+  "set": {
+   "species": "Houndstone",
+   "item": "Assault Vest",
+   "ability": "Fluffy",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Shadow Sneak",
+    "Poltergeist",
+    "Play Rough",
+    "Body Press"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Flamigo（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Flamigo",
+   "item": "Choice Band",
+   "ability": "Scrappy",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Brave Bird",
+    "Throat Chop",
+    "U-turn",
+    "Close Combat"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Baxcalibur（Choice Band）",
+  "src": "決まり（gen9ランダム対戦「Fast Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Baxcalibur",
+   "item": "Choice Band",
+   "ability": "Thermal Exchange",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Glaive Rush",
+    "Icicle Crash",
+    "Ice Shard",
+    "Earthquake"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Archaludon（Assault Vest）",
+  "src": "決まり（gen9ランダム対戦「Bulky Attacker」の持ち物の決まり）",
+  "set": {
+   "species": "Archaludon",
+   "item": "Assault Vest",
+   "ability": "Stamina",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Draco Meteor",
+    "Thunderbolt",
+    "Flash Cannon",
+    "Dragon Tail"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Archaludon（Weakness Policy）",
+  "src": "M-Cで一番多いブリジュラスの型（2構築）の持ち物を替えたもの（ユーザーの指定）",
+  "set": {
+   "species": "Archaludon",
+   "item": "Weakness Policy",
+   "ability": "Stamina",
+   "nature": "Calm",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 31,
+    "spe": 3
+   },
+   "moves": [
+    "Draco Meteor",
+    "Thunderbolt",
+    "Stealth Rock",
+    "Roar"
+   ],
+   "level": 50
+  }
+ }
+]

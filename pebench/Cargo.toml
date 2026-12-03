@@ -1,0 +1,10 @@
+[package]
+name = "pebench"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+poke-engine = { path = "../engine", features = ["bss"] }
+
+[profile.release]
+opt-level = 3

@@ -1,0 +1,282 @@
+{
+ "shell1": [
+  {
+   "species": "garchomp",
+   "item": "choicescarf",
+   "ability": "roughskin",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 0,
+    "atk": 31,
+    "def": 3,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "earthquake",
+    "outrage",
+    "rocktomb",
+    "fireblast"
+   ],
+   "level": 50,
+   "jp": "ガブリアス",
+   "rank": 22
+  },
+  {
+   "species": "mimikyu",
+   "item": "lifeorb",
+   "ability": "disguise",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 9,
+    "atk": 32,
+    "def": 25,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "moves": [
+    "shadowsneak",
+    "playrough",
+    "drainpunch",
+    "curse"
+   ],
+   "level": 50,
+   "jp": "ミミッキュ",
+   "rank": 25
+  },
+  {
+   "species": "hippowdon",
+   "item": "rockyhelmet",
+   "ability": "sandstream",
+   "nature": "Impish",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 22,
+    "spa": 0,
+    "spd": 12,
+    "spe": 0
+   },
+   "moves": [
+    "earthquake",
+    "yawn",
+    "icefang",
+    "slackoff"
+   ],
+   "level": 50,
+   "jp": "カバルドン",
+   "rank": 74
+  },
+  {
+   "species": "primarina",
+   "item": "sitrusberry",
+   "ability": "torrent",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 4,
+    "spd": 23,
+    "spe": 7
+   },
+   "moves": [
+    "sparklingaria",
+    "moonblast",
+    "encore",
+    "substitute"
+   ],
+   "level": 50,
+   "jp": "アシレーヌ",
+   "rank": 1
+  },
+  {
+   "species": "archaludon",
+   "item": "leftovers",
+   "ability": "stamina",
+   "nature": "Bold",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 20,
+    "spa": 0,
+    "spd": 14,
+    "spe": 0
+   },
+   "moves": [
+    "dragonpulse",
+    "flashcannon",
+    "substitute",
+    "electroshot"
+   ],
+   "level": 50,
+   "jp": "ブリジュラス",
+   "rank": 3
+  }
+ ],
+ "shell1_alt": {
+  "species": "Basculegion",
+  "item": "mysticwater",
+  "ability": "adaptability",
+  "nature": "Adamant",
+  "evs": {
+   "hp": 9,
+   "atk": 31,
+   "def": 7,
+   "spa": 0,
+   "spd": 19,
+   "spe": 0
+  },
+  "moves": [
+   "wavecrash",
+   "lastrespects",
+   "flipturn",
+   "aquajet"
+  ],
+  "level": 50,
+  "jp": "イダイトウ",
+  "rank": 8
+ },
+ "shell2": [
+  {
+   "species": "Basculegion",
+   "item": "mysticwater",
+   "ability": "adaptability",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 9,
+    "atk": 31,
+    "def": 7,
+    "spa": 0,
+    "spd": 19,
+    "spe": 0
+   },
+   "moves": [
+    "wavecrash",
+    "lastrespects",
+    "flipturn",
+    "aquajet"
+   ],
+   "level": 50,
+   "jp": "イダイトウ",
+   "rank": 8
+  },
+  {
+   "species": "gholdengo",
+   "item": "airballoon",
+   "ability": "goodasgold",
+   "nature": "Calm",
+   "evs": {
+    "hp": 31,
+    "atk": 0,
+    "def": 11,
+    "spa": 0,
+    "spd": 20,
+    "spe": 4
+   },
+   "moves": [
+    "shadowball",
+    "focusblast",
+    "nastyplot",
+    "recover"
+   ],
+   "level": 50,
+   "jp": "サーフゴー",
+   "rank": 12
+  },
+  {
+   "species": "corviknight",
+   "item": "rockyhelmet",
+   "ability": "mirrorarmor",
+   "nature": "Relaxed",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 30,
+    "spa": 0,
+    "spd": 4,
+    "spe": 0
+   },
+   "moves": [
+    "bravebird",
+    "uturn",
+    "taunt",
+    "roost"
+   ],
+   "level": 50,
+   "jp": "アーマーガア",
+   "rank": 7
+  },
+  {
+   "species": "Indeedee",
+   "item": "choicescarf",
+   "ability": "psychicsurge",
+   "nature": "Timid",
+   "evs": {
+    "hp": 8,
+    "atk": 0,
+    "def": 7,
+    "spa": 25,
+    "spd": 0,
+    "spe": 26
+   },
+   "moves": [
+    "expandingforce",
+    "mysticalfire",
+    "encore",
+    "trick"
+   ],
+   "level": 50,
+   "jp": "イエッサン",
+   "rank": 7
+  },
+  {
+   "species": "umbreon",
+   "item": "leftovers",
+   "ability": "synchronize",
+   "nature": "Bold",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    "foulplay",
+    "toxic",
+    "roar",
+    "moonlight"
+   ],
+   "level": 50,
+   "jp": "ブラッキー",
+   "rank": 12
+  }
+ ],
+ "shell2_alt": {
+  "species": "meowscarada",
+  "item": "lifeorb",
+  "ability": "protean",
+  "nature": "Adamant",
+  "evs": {
+   "hp": 0,
+   "atk": 32,
+   "def": 1,
+   "spa": 0,
+   "spd": 1,
+   "spe": 32
+  },
+  "moves": [
+   "thunderpunch",
+   "foulplay",
+   "suckerpunch",
+   "tripleaxel"
+  ],
+  "level": 50,
+  "jp": "マスカーニャ",
+  "rank": 8
+ }
+}

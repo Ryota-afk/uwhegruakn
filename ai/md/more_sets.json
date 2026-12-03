@@ -1,0 +1,3954 @@
+[
+ {
+  "kind": "item2",
+  "name": "Primarina（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Primarina",
+   "item": "Assault Vest",
+   "ability": "Torrent",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 9,
+    "spa": 9,
+    "spd": 10,
+    "spe": 6
+   },
+   "moves": [
+    "Aqua Jet",
+    "Moonblast",
+    "Surf",
+    "Sparkling Aria"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Lucario（Choice Specs）",
+  "src": "M-Cでメガでない型のうち一番多い型（41体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Lucario",
+   "item": "Choice Specs",
+   "ability": "Steadfast",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Aura Sphere",
+    "Dark Pulse",
+    "Steel Beam",
+    "Vacuum Wave"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Lucario（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Lucario",
+   "item": "Assault Vest",
+   "ability": "Steadfast",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Aura Sphere",
+    "Dark Pulse",
+    "Steel Beam",
+    "Vacuum Wave"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Rillaboom（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Rillaboom",
+   "item": "Assault Vest",
+   "ability": "Grassy Surge",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 20,
+    "atk": 32,
+    "def": 4,
+    "spa": 0,
+    "spd": 0,
+    "spe": 10
+   },
+   "moves": [
+    "Drum Beating",
+    "Grassy Glide",
+    "Superpower",
+    "U-turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Rillaboom（Weakness Policy）",
+  "src": "M-Cで一番多い型の持ち物を替えた（決まりB）",
+  "set": {
+   "species": "Rillaboom",
+   "item": "Weakness Policy",
+   "ability": "Grassy Surge",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 20,
+    "atk": 32,
+    "def": 4,
+    "spa": 0,
+    "spd": 0,
+    "spe": 10
+   },
+   "moves": [
+    "Drum Beating",
+    "Grassy Glide",
+    "Superpower",
+    "Swords Dance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Archaludon（Choice Specs）",
+  "src": "M-Cでメガでない型のうち一番多い型（48体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Archaludon",
+   "item": "Choice Specs",
+   "ability": "Stamina",
+   "nature": "Calm",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 31,
+    "spe": 3
+   },
+   "moves": [
+    "Draco Meteor",
+    "Thunderbolt",
+    "Flash Cannon",
+    "Dragon Tail"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Slowking-Galar（Choice Specs）",
+  "src": "M-Cでメガでない型のうち一番多い型（9体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Slowking-Galar",
+   "item": "Choice Specs",
+   "ability": "Regenerator",
+   "nature": "Modest",
+   "evs": {
+    "hp": 31,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 3,
+    "spe": 0
+   },
+   "moves": [
+    "Flamethrower",
+    "Ice Beam",
+    "Psychic Noise",
+    "Sludge Bomb"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Garchomp（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（78体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Garchomp",
+   "item": "Choice Band",
+   "ability": "Rough Skin",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "Outrage",
+    "Rock Slide",
+    "Dragon Tail"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Garchomp（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Garchomp",
+   "item": "Assault Vest",
+   "ability": "Rough Skin",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "Outrage",
+    "Rock Slide",
+    "Dragon Tail"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Clefable（Choice Specs）",
+  "src": "M-Cでメガでない型のうち一番多い型（5体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Clefable",
+   "item": "Choice Specs",
+   "ability": "Unaware",
+   "nature": "Bold",
+   "evs": {
+    "hp": 31,
+    "atk": 0,
+    "def": 27,
+    "spa": 0,
+    "spd": 8,
+    "spe": 0
+   },
+   "moves": [
+    "Flamethrower",
+    "Moonblast",
+    "Psychic",
+    "Thunderbolt"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Clefable（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Clefable",
+   "item": "Assault Vest",
+   "ability": "Unaware",
+   "nature": "Bold",
+   "evs": {
+    "hp": 31,
+    "atk": 0,
+    "def": 27,
+    "spa": 0,
+    "spd": 8,
+    "spe": 0
+   },
+   "moves": [
+    "Flamethrower",
+    "Moonblast",
+    "Psychic",
+    "Thunderbolt"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Cinderace（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Cinderace",
+   "item": "Assault Vest",
+   "ability": "Libero",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Gunk Shot",
+    "High Jump Kick",
+    "Pyro Ball",
+    "Sucker Punch"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Greninja（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Greninja",
+   "item": "Assault Vest",
+   "ability": "Torrent",
+   "nature": "Modest",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Counter",
+    "Dark Pulse",
+    "Surf",
+    "Water Shuriken"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Gyarados（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（7体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Gyarados",
+   "item": "Choice Band",
+   "ability": "Intimidate",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 5,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 29
+   },
+   "moves": [
+    "Earthquake",
+    "Ice Fang",
+    "Waterfall",
+    "Power Whip"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Gyarados（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Gyarados",
+   "item": "Assault Vest",
+   "ability": "Intimidate",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 5,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 29
+   },
+   "moves": [
+    "Earthquake",
+    "Ice Fang",
+    "Waterfall",
+    "Power Whip"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Gyarados（Weakness Policy）",
+  "src": "M-Cで一番多い型の持ち物を替えた（決まりB）",
+  "set": {
+   "species": "Gyarados",
+   "item": "Weakness Policy",
+   "ability": "Intimidate",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 5,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 29
+   },
+   "moves": [
+    "Dragon Dance",
+    "Earthquake",
+    "Ice Fang",
+    "Waterfall"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Hippowdon（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（51体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Hippowdon",
+   "item": "Choice Band",
+   "ability": "Sand Stream",
+   "nature": "Impish",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    "Earthquake",
+    "Ice Fang",
+    "Stone Edge",
+    "Bulldoze"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Hippowdon（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Hippowdon",
+   "item": "Assault Vest",
+   "ability": "Sand Stream",
+   "nature": "Impish",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    "Earthquake",
+    "Ice Fang",
+    "Stone Edge",
+    "Bulldoze"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Salamence（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（1体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Salamence",
+   "item": "Choice Band",
+   "ability": "Intimidate",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "Iron Head",
+    "Outrage",
+    "Rock Slide"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Salamence（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Salamence",
+   "item": "Assault Vest",
+   "ability": "Intimidate",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "Iron Head",
+    "Outrage",
+    "Rock Slide"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Baxcalibur（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Baxcalibur",
+   "item": "Assault Vest",
+   "ability": "Thermal Exchange",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "Glaive Rush",
+    "Icicle Crash",
+    "Ice Shard"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Baxcalibur（Weakness Policy）",
+  "src": "M-Cで一番多い型の持ち物を替えた（決まりB）",
+  "set": {
+   "species": "Baxcalibur",
+   "item": "Weakness Policy",
+   "ability": "Thermal Exchange",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "Glaive Rush",
+    "Icicle Crash",
+    "Swords Dance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Gholdengo（Choice Specs）",
+  "src": "M-Cでメガでない型のうち一番多い型（34体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Gholdengo",
+   "item": "Choice Specs",
+   "ability": "Good as Gold",
+   "nature": "Timid",
+   "evs": {
+    "hp": 1,
+    "atk": 0,
+    "def": 1,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Make It Rain",
+    "Shadow Ball",
+    "Thunderbolt",
+    "Flash Cannon"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Gholdengo（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Gholdengo",
+   "item": "Assault Vest",
+   "ability": "Good as Gold",
+   "nature": "Timid",
+   "evs": {
+    "hp": 1,
+    "atk": 0,
+    "def": 1,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Make It Rain",
+    "Shadow Ball",
+    "Thunderbolt",
+    "Flash Cannon"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Golisopod（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（43体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Golisopod",
+   "item": "Choice Band",
+   "ability": "Emergency Exit",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 31,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 3,
+    "spe": 0
+   },
+   "moves": [
+    "Close Combat",
+    "First Impression",
+    "Iron Head",
+    "U-turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Golisopod（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Golisopod",
+   "item": "Assault Vest",
+   "ability": "Emergency Exit",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 31,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 3,
+    "spe": 0
+   },
+   "moves": [
+    "Close Combat",
+    "First Impression",
+    "Iron Head",
+    "U-turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Corviknight（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（22体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Corviknight",
+   "item": "Choice Band",
+   "ability": "Pressure",
+   "nature": "Impish",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    "Body Press",
+    "U-turn",
+    "Iron Head",
+    "Brave Bird"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Corviknight（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Corviknight",
+   "item": "Assault Vest",
+   "ability": "Pressure",
+   "nature": "Impish",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    "Body Press",
+    "U-turn",
+    "Iron Head",
+    "Brave Bird"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Corviknight（Weakness Policy）",
+  "src": "M-Cで一番多い型の持ち物を替えた（決まりB）",
+  "set": {
+   "species": "Corviknight",
+   "item": "Weakness Policy",
+   "ability": "Pressure",
+   "nature": "Impish",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    "Body Press",
+    "Iron Defense",
+    "Roost",
+    "U-turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Indeedee（Choice Specs）",
+  "src": "M-Cでメガでない型のうち一番多い型（22体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Indeedee",
+   "item": "Choice Specs",
+   "ability": "Psychic Surge",
+   "nature": "Timid",
+   "evs": {
+    "hp": 8,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 26
+   },
+   "moves": [
+    "Expanding Force",
+    "Mystical Fire",
+    "Shadow Ball",
+    "Dazzling Gleam"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Indeedee（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Indeedee",
+   "item": "Assault Vest",
+   "ability": "Psychic Surge",
+   "nature": "Timid",
+   "evs": {
+    "hp": 8,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 26
+   },
+   "moves": [
+    "Expanding Force",
+    "Mystical Fire",
+    "Shadow Ball",
+    "Dazzling Gleam"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Starmie（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（5体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Starmie",
+   "item": "Choice Band",
+   "ability": "Illuminate",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 6,
+    "atk": 30,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 30
+   },
+   "moves": [
+    "Aqua Jet",
+    "Flip Turn",
+    "Ice Spinner",
+    "Liquidation"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Starmie（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Starmie",
+   "item": "Assault Vest",
+   "ability": "Illuminate",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 6,
+    "atk": 30,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 30
+   },
+   "moves": [
+    "Aqua Jet",
+    "Flip Turn",
+    "Ice Spinner",
+    "Liquidation"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Basculegion（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（40体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Basculegion",
+   "item": "Choice Band",
+   "ability": "Adaptability",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 2,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Aqua Jet",
+    "Flip Turn",
+    "Last Respects",
+    "Wave Crash"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Meowscarada（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Meowscarada",
+   "item": "Assault Vest",
+   "ability": "Protean",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    "Foul Play",
+    "Sucker Punch",
+    "Thunder Punch",
+    "Triple Axel"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Charizard（Choice Specs）",
+  "src": "M-Cでメガでない型のうち一番多い型（31体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Charizard",
+   "item": "Choice Specs",
+   "ability": "Blaze",
+   "nature": "Modest",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Air Slash",
+    "Solar Beam",
+    "Weather Ball",
+    "Flamethrower"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Charizard（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Charizard",
+   "item": "Assault Vest",
+   "ability": "Blaze",
+   "nature": "Modest",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Air Slash",
+    "Solar Beam",
+    "Weather Ball",
+    "Flamethrower"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Metagross（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（21体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Metagross",
+   "item": "Choice Band",
+   "ability": "Clear Body",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 10,
+    "atk": 25,
+    "def": 0,
+    "spa": 8,
+    "spd": 0,
+    "spe": 23
+   },
+   "moves": [
+    "Bullet Punch",
+    "Earthquake",
+    "Grass Knot",
+    "Psychic Fangs"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Metagross（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Metagross",
+   "item": "Assault Vest",
+   "ability": "Clear Body",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 10,
+    "atk": 25,
+    "def": 0,
+    "spa": 8,
+    "spd": 0,
+    "spe": 23
+   },
+   "moves": [
+    "Bullet Punch",
+    "Earthquake",
+    "Grass Knot",
+    "Psychic Fangs"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Volcarona（Choice Specs）",
+  "src": "M-Cでメガでない型のうち一番多い型（14体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Volcarona",
+   "item": "Choice Specs",
+   "ability": "Flame Body",
+   "nature": "Modest",
+   "evs": {
+    "hp": 1,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    "Bug Buzz",
+    "Fiery Dance",
+    "Giga Drain",
+    "Psychic"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Volcarona（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Volcarona",
+   "item": "Assault Vest",
+   "ability": "Flame Body",
+   "nature": "Modest",
+   "evs": {
+    "hp": 1,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    "Bug Buzz",
+    "Fiery Dance",
+    "Giga Drain",
+    "Psychic"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Volcarona（Weakness Policy）",
+  "src": "M-Cで一番多い型の持ち物を替えた（決まりB）",
+  "set": {
+   "species": "Volcarona",
+   "item": "Weakness Policy",
+   "ability": "Flame Body",
+   "nature": "Modest",
+   "evs": {
+    "hp": 1,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    "Bug Buzz",
+    "Fiery Dance",
+    "Giga Drain",
+    "Quiver Dance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Mimikyu（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（56体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Mimikyu",
+   "item": "Choice Band",
+   "ability": "Disguise",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Play Rough",
+    "Shadow Claw",
+    "Shadow Sneak",
+    "Wood Hammer"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Mimikyu（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Mimikyu",
+   "item": "Assault Vest",
+   "ability": "Disguise",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Play Rough",
+    "Shadow Claw",
+    "Shadow Sneak",
+    "Wood Hammer"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Mimikyu（Weakness Policy）",
+  "src": "M-Cで一番多い型の持ち物を替えた（決まりB）",
+  "set": {
+   "species": "Mimikyu",
+   "item": "Weakness Policy",
+   "ability": "Disguise",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Play Rough",
+    "Shadow Claw",
+    "Shadow Sneak",
+    "Swords Dance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Glimmora（Choice Specs）",
+  "src": "M-Cでメガでない型のうち一番多い型（15体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Glimmora",
+   "item": "Choice Specs",
+   "ability": "Toxic Debris",
+   "nature": "Modest",
+   "evs": {
+    "hp": 1,
+    "atk": 0,
+    "def": 1,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Energy Ball",
+    "Mud Shot",
+    "Sludge Bomb",
+    "Power Gem"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Glimmora（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Glimmora",
+   "item": "Assault Vest",
+   "ability": "Toxic Debris",
+   "nature": "Modest",
+   "evs": {
+    "hp": 1,
+    "atk": 0,
+    "def": 1,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Energy Ball",
+    "Mud Shot",
+    "Sludge Bomb",
+    "Power Gem"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Toxapex（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Toxapex",
+   "item": "Assault Vest",
+   "ability": "Regenerator",
+   "nature": "Calm",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 14,
+    "spa": 0,
+    "spd": 20,
+    "spe": 0
+   },
+   "moves": [
+    "Infestation",
+    "Poison Jab",
+    "Payback",
+    "Surf"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Snorlax（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（5体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Snorlax",
+   "item": "Choice Band",
+   "ability": "Immunity",
+   "nature": "Relaxed",
+   "evs": {
+    "hp": 28,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 6,
+    "spe": 0
+   },
+   "moves": [
+    "Earthquake",
+    "Ice Beam",
+    "Fissure",
+    "Smack Down"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Snorlax（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Snorlax",
+   "item": "Assault Vest",
+   "ability": "Immunity",
+   "nature": "Relaxed",
+   "evs": {
+    "hp": 28,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 6,
+    "spe": 0
+   },
+   "moves": [
+    "Earthquake",
+    "Ice Beam",
+    "Fissure",
+    "Smack Down"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Scizor（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Scizor",
+   "item": "Assault Vest",
+   "ability": "Technician",
+   "nature": "Brave",
+   "evs": {
+    "hp": 32,
+    "atk": 1,
+    "def": 32,
+    "spa": 0,
+    "spd": 1,
+    "spe": 0
+   },
+   "moves": [
+    "Bullet Punch",
+    "Knock Off",
+    "U-turn",
+    "Close Combat"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Rotom-Wash（Choice Specs）",
+  "src": "M-Cでメガでない型のうち一番多い型（12体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Rotom-Wash",
+   "item": "Choice Specs",
+   "ability": "Levitate",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Hydro Pump",
+    "Thunderbolt",
+    "Volt Switch",
+    "Discharge"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Rotom-Wash（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Rotom-Wash",
+   "item": "Assault Vest",
+   "ability": "Levitate",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Hydro Pump",
+    "Thunderbolt",
+    "Volt Switch",
+    "Discharge"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Floette-Eternal（Choice Specs）",
+  "src": "M-Cでメガでない型のうち一番多い型（3体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Floette-Eternal",
+   "item": "Choice Specs",
+   "ability": "Flower Veil",
+   "nature": "Timid",
+   "evs": {
+    "hp": 8,
+    "atk": 0,
+    "def": 1,
+    "spa": 32,
+    "spd": 0,
+    "spe": 25
+   },
+   "moves": [
+    "Grass Knot",
+    "Light of Ruin",
+    "Moonblast",
+    "Psychic"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Floette-Eternal（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Floette-Eternal",
+   "item": "Assault Vest",
+   "ability": "Flower Veil",
+   "nature": "Timid",
+   "evs": {
+    "hp": 8,
+    "atk": 0,
+    "def": 1,
+    "spa": 32,
+    "spd": 0,
+    "spe": 25
+   },
+   "moves": [
+    "Grass Knot",
+    "Light of Ruin",
+    "Moonblast",
+    "Psychic"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Ceruledge（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（8体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Ceruledge",
+   "item": "Choice Band",
+   "ability": "Flash Fire",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 17,
+    "atk": 22,
+    "def": 15,
+    "spa": 0,
+    "spd": 0,
+    "spe": 12
+   },
+   "moves": [
+    "Bitter Blade",
+    "Poltergeist",
+    "Shadow Sneak",
+    "Close Combat"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Ceruledge（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Ceruledge",
+   "item": "Assault Vest",
+   "ability": "Flash Fire",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 17,
+    "atk": 22,
+    "def": 15,
+    "spa": 0,
+    "spd": 0,
+    "spe": 12
+   },
+   "moves": [
+    "Bitter Blade",
+    "Poltergeist",
+    "Shadow Sneak",
+    "Close Combat"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Ceruledge（Weakness Policy）",
+  "src": "M-Cで一番多い型の持ち物を替えた（決まりB）",
+  "set": {
+   "species": "Ceruledge",
+   "item": "Weakness Policy",
+   "ability": "Flash Fire",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 17,
+    "atk": 22,
+    "def": 15,
+    "spa": 0,
+    "spd": 0,
+    "spe": 12
+   },
+   "moves": [
+    "Bitter Blade",
+    "Poltergeist",
+    "Shadow Sneak",
+    "Swords Dance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Toucannon（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（5体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Toucannon",
+   "item": "Choice Band",
+   "ability": "Skill Link",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 5,
+    "def": 29,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "moves": [
+    "Beak Blast",
+    "Bullet Seed",
+    "Rock Blast",
+    "U-turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Toucannon（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Toucannon",
+   "item": "Assault Vest",
+   "ability": "Skill Link",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 32,
+    "atk": 5,
+    "def": 29,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   },
+   "moves": [
+    "Beak Blast",
+    "Bullet Seed",
+    "Rock Blast",
+    "U-turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Samurott-Hisui（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Samurott-Hisui",
+   "item": "Assault Vest",
+   "ability": "Sharpness",
+   "nature": "Careful",
+   "evs": {
+    "hp": 26,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 32,
+    "spe": 8
+   },
+   "moves": [
+    "Ceaseless Edge",
+    "Ice Beam",
+    "Sucker Punch",
+    "Sacred Sword"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Vanilluxe（Choice Specs）",
+  "src": "M-Cでメガでない型のうち一番多い型（5体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Vanilluxe",
+   "item": "Choice Specs",
+   "ability": "Snow Warning",
+   "nature": "Modest",
+   "evs": {
+    "hp": 25,
+    "atk": 0,
+    "def": 1,
+    "spa": 25,
+    "spd": 0,
+    "spe": 15
+   },
+   "moves": [
+    "Blizzard",
+    "Freeze-Dry",
+    "Ice Shard",
+    "Mirror Coat"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Vanilluxe（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Vanilluxe",
+   "item": "Assault Vest",
+   "ability": "Snow Warning",
+   "nature": "Modest",
+   "evs": {
+    "hp": 25,
+    "atk": 0,
+    "def": 1,
+    "spa": 25,
+    "spd": 0,
+    "spe": 15
+   },
+   "moves": [
+    "Blizzard",
+    "Freeze-Dry",
+    "Ice Shard",
+    "Mirror Coat"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Goodra-Hisui（Choice Specs）",
+  "src": "M-Cでメガでない型のうち一番多い型（12体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Goodra-Hisui",
+   "item": "Choice Specs",
+   "ability": "Gooey",
+   "nature": "Modest",
+   "evs": {
+    "hp": 20,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 14
+   },
+   "moves": [
+    "Flamethrower",
+    "Flash Cannon",
+    "Ice Beam",
+    "Thunderbolt"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Mawile（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（5体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Mawile",
+   "item": "Choice Band",
+   "ability": "Hyper Cutter",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 30,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 4
+   },
+   "moves": [
+    "Knock Off",
+    "Play Rough",
+    "Sucker Punch",
+    "Fire Fang"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Mawile（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Mawile",
+   "item": "Assault Vest",
+   "ability": "Hyper Cutter",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 30,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 4
+   },
+   "moves": [
+    "Knock Off",
+    "Play Rough",
+    "Sucker Punch",
+    "Fire Fang"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Mawile（Weakness Policy）",
+  "src": "M-Cで一番多い型の持ち物を替えた（決まりB）",
+  "set": {
+   "species": "Mawile",
+   "item": "Weakness Policy",
+   "ability": "Hyper Cutter",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 30,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 4
+   },
+   "moves": [
+    "Knock Off",
+    "Play Rough",
+    "Sucker Punch",
+    "Swords Dance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Gengar（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Gengar",
+   "item": "Assault Vest",
+   "ability": "Cursed Body",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Icy Wind",
+    "Shadow Ball",
+    "Sludge Wave",
+    "Sludge Bomb"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Excadrill（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（11体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Excadrill",
+   "item": "Choice Band",
+   "ability": "Sand Rush",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 9,
+    "spa": 0,
+    "spd": 0,
+    "spe": 25
+   },
+   "moves": [
+    "Earthquake",
+    "Iron Head",
+    "Rock Slide",
+    "Horn Drill"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Excadrill（Weakness Policy）",
+  "src": "M-Cで一番多い型の持ち物を替えた（決まりB）",
+  "set": {
+   "species": "Excadrill",
+   "item": "Weakness Policy",
+   "ability": "Sand Rush",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 9,
+    "spa": 0,
+    "spd": 0,
+    "spe": 25
+   },
+   "moves": [
+    "Earthquake",
+    "Iron Head",
+    "Rock Slide",
+    "Swords Dance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Tyranitar（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（10体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Tyranitar",
+   "item": "Choice Band",
+   "ability": "Sand Stream",
+   "nature": "Careful",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 12,
+    "spe": 22
+   },
+   "moves": [
+    "Knock Off",
+    "Rock Tomb",
+    "Ice Punch",
+    "Ice Beam"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Aegislash（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（12体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Aegislash",
+   "item": "Choice Band",
+   "ability": "Stance Change",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Close Combat",
+    "Poltergeist",
+    "Shadow Sneak",
+    "Iron Head"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Aegislash（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Aegislash",
+   "item": "Assault Vest",
+   "ability": "Stance Change",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Close Combat",
+    "Poltergeist",
+    "Shadow Sneak",
+    "Iron Head"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Aegislash（Weakness Policy）",
+  "src": "M-Cで一番多い型の持ち物を替えた（決まりB）",
+  "set": {
+   "species": "Aegislash",
+   "item": "Weakness Policy",
+   "ability": "Stance Change",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Close Combat",
+    "Poltergeist",
+    "Shadow Sneak",
+    "Swords Dance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Lopunny（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（5体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Lopunny",
+   "item": "Choice Band",
+   "ability": "Cute Charm",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 15,
+    "atk": 31,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 20
+   },
+   "moves": [
+    "Close Combat",
+    "Fake Out",
+    "Ice Punch",
+    "Mach Punch"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Lopunny（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Lopunny",
+   "item": "Assault Vest",
+   "ability": "Cute Charm",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 15,
+    "atk": 31,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 20
+   },
+   "moves": [
+    "Close Combat",
+    "Fake Out",
+    "Ice Punch",
+    "Mach Punch"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Rotom-Heat（Choice Specs）",
+  "src": "M-Cでメガでない型のうち一番多い型（15体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Rotom-Heat",
+   "item": "Choice Specs",
+   "ability": "Levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 7,
+    "spa": 13,
+    "spd": 7,
+    "spe": 7
+   },
+   "moves": [
+    "Overheat",
+    "Thunderbolt",
+    "Volt Switch",
+    "Foul Play"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Rotom-Heat（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Rotom-Heat",
+   "item": "Assault Vest",
+   "ability": "Levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 7,
+    "spa": 13,
+    "spd": 7,
+    "spe": 7
+   },
+   "moves": [
+    "Overheat",
+    "Thunderbolt",
+    "Volt Switch",
+    "Foul Play"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Rotom-Heat（Weakness Policy）",
+  "src": "M-Cで一番多い型の持ち物を替えた（決まりB）",
+  "set": {
+   "species": "Rotom-Heat",
+   "item": "Weakness Policy",
+   "ability": "Levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 7,
+    "spa": 13,
+    "spd": 7,
+    "spe": 7
+   },
+   "moves": [
+    "Nasty Plot",
+    "Overheat",
+    "Protect",
+    "Thunderbolt"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Blastoise（Weakness Policy）",
+  "src": "M-Cで一番多い型の持ち物を替えた（決まりB）",
+  "set": {
+   "species": "Blastoise",
+   "item": "Weakness Policy",
+   "ability": "Torrent",
+   "nature": "Modest",
+   "evs": {
+    "hp": 21,
+    "atk": 0,
+    "def": 0,
+    "spa": 25,
+    "spd": 0,
+    "spe": 19
+   },
+   "moves": [
+    "Ice Beam",
+    "Shell Smash",
+    "Surf",
+    "Water Spout"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Blaziken（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（3体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Blaziken",
+   "item": "Choice Band",
+   "ability": "Speed Boost",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Close Combat",
+    "Flare Blitz",
+    "Stone Edge",
+    "Thunder Punch"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Blaziken（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Blaziken",
+   "item": "Assault Vest",
+   "ability": "Speed Boost",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Close Combat",
+    "Flare Blitz",
+    "Stone Edge",
+    "Thunder Punch"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Ninetales-Alola（Choice Specs）",
+  "src": "M-Cでメガでない型のうち一番多い型（10体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Ninetales-Alola",
+   "item": "Choice Specs",
+   "ability": "Snow Warning",
+   "nature": "Timid",
+   "evs": {
+    "hp": 7,
+    "atk": 0,
+    "def": 1,
+    "spa": 32,
+    "spd": 0,
+    "spe": 26
+   },
+   "moves": [
+    "Freeze-Dry",
+    "Blizzard",
+    "Foul Play",
+    "Ice Beam"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Ninetales-Alola（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Ninetales-Alola",
+   "item": "Assault Vest",
+   "ability": "Snow Warning",
+   "nature": "Timid",
+   "evs": {
+    "hp": 7,
+    "atk": 0,
+    "def": 1,
+    "spa": 32,
+    "spd": 0,
+    "spe": 26
+   },
+   "moves": [
+    "Freeze-Dry",
+    "Blizzard",
+    "Foul Play",
+    "Ice Beam"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Ninetales-Alola（Weakness Policy）",
+  "src": "M-Cで一番多い型の持ち物を替えた（決まりB）",
+  "set": {
+   "species": "Ninetales-Alola",
+   "item": "Weakness Policy",
+   "ability": "Snow Warning",
+   "nature": "Timid",
+   "evs": {
+    "hp": 7,
+    "atk": 0,
+    "def": 1,
+    "spa": 32,
+    "spd": 0,
+    "spe": 26
+   },
+   "moves": [
+    "Encore",
+    "Freeze-Dry",
+    "Nasty Plot",
+    "Substitute"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Meganium（Choice Specs）",
+  "src": "M-Cでメガでない型のうち一番多い型（10体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Meganium",
+   "item": "Choice Specs",
+   "ability": "Overgrow",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Dazzling Gleam",
+    "Solar Beam",
+    "Trailblaze",
+    "Weather Ball"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Meganium（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Meganium",
+   "item": "Assault Vest",
+   "ability": "Overgrow",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Dazzling Gleam",
+    "Solar Beam",
+    "Trailblaze",
+    "Weather Ball"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Dragonite（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（6体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Dragonite",
+   "item": "Choice Band",
+   "ability": "Multiscale",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 25,
+    "atk": 26,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 15
+   },
+   "moves": [
+    "Earthquake",
+    "Extreme Speed",
+    "Ice Spinner",
+    "Rock Tomb"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Dragonite（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Dragonite",
+   "item": "Assault Vest",
+   "ability": "Multiscale",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 25,
+    "atk": 26,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 15
+   },
+   "moves": [
+    "Earthquake",
+    "Extreme Speed",
+    "Ice Spinner",
+    "Rock Tomb"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Delphox（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Delphox",
+   "item": "Assault Vest",
+   "ability": "Blaze",
+   "nature": "Timid",
+   "evs": {
+    "hp": 31,
+    "atk": 0,
+    "def": 31,
+    "spa": 0,
+    "spd": 0,
+    "spe": 4
+   },
+   "moves": [
+    "Mystical Fire",
+    "Psyshock",
+    "Flamethrower",
+    "Dazzling Gleam"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Hydreigon（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Hydreigon",
+   "item": "Assault Vest",
+   "ability": "Levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Dark Pulse",
+    "Draco Meteor",
+    "Flamethrower",
+    "U-turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Skeledirge（Choice Specs）",
+  "src": "M-Cでメガでない型のうち一番多い型（6体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Skeledirge",
+   "item": "Choice Specs",
+   "ability": "Unaware",
+   "nature": "Calm",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 32,
+    "spe": 2
+   },
+   "moves": [
+    "Torch Song",
+    "Hex",
+    "Shadow Ball",
+    "Scorching Sands"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Skeledirge（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Skeledirge",
+   "item": "Assault Vest",
+   "ability": "Unaware",
+   "nature": "Calm",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 32,
+    "spe": 2
+   },
+   "moves": [
+    "Torch Song",
+    "Hex",
+    "Shadow Ball",
+    "Scorching Sands"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Staraptor（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Staraptor",
+   "item": "Assault Vest",
+   "ability": "Intimidate",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 27,
+    "atk": 7,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Blaze Kick",
+    "Brave Bird",
+    "Close Combat",
+    "Final Gambit"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Pawmot（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（6体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Pawmot",
+   "item": "Choice Band",
+   "ability": "Iron Fist",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Close Combat",
+    "Double Shock",
+    "Ice Punch",
+    "Nuzzle"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Pawmot（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Pawmot",
+   "item": "Assault Vest",
+   "ability": "Iron Fist",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Close Combat",
+    "Double Shock",
+    "Ice Punch",
+    "Nuzzle"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Kingambit（Choice Band）",
+  "src": "M-Cでメガでない型のうち一番多い型（13体中）をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Kingambit",
+   "item": "Choice Band",
+   "ability": "Supreme Overlord",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 2,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Iron Head",
+    "Kowtow Cleave",
+    "Sucker Punch",
+    "Guillotine"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Kingambit（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Kingambit",
+   "item": "Assault Vest",
+   "ability": "Supreme Overlord",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 2,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Iron Head",
+    "Kowtow Cleave",
+    "Sucker Punch",
+    "Guillotine"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Kingambit（Weakness Policy）",
+  "src": "M-Cで一番多い型の持ち物を替えた（決まりB）",
+  "set": {
+   "species": "Kingambit",
+   "item": "Weakness Policy",
+   "ability": "Supreme Overlord",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 2,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Iron Head",
+    "Kowtow Cleave",
+    "Sucker Punch",
+    "Swords Dance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Pelipper（Assault Vest）",
+  "src": "M-Cで一番多い型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Pelipper",
+   "item": "Assault Vest",
+   "ability": "Drizzle",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 3,
+    "spa": 15,
+    "spd": 16,
+    "spe": 0
+   },
+   "moves": [
+    "Hurricane",
+    "Ice Beam",
+    "Surf",
+    "U-turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "move2",
+  "name": "Umbreon（Wonder Room）",
+  "src": "M-Cで一番多い型の、使われる回数が一番少ない技（Protect）を新しく覚えた技に替えた（決まりC）",
+  "set": {
+   "species": "Umbreon",
+   "item": "Leftovers",
+   "ability": "Inner Focus",
+   "nature": "Bold",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    "Foul Play",
+    "Wonder Room",
+    "Wish",
+    "Yawn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "move2",
+  "name": "Umbreon（Play Rough）",
+  "src": "M-Cで一番多い型の、使われる回数が一番少ない技（Protect）を新しく覚えた技に替えた（決まりC）",
+  "set": {
+   "species": "Umbreon",
+   "item": "Leftovers",
+   "ability": "Inner Focus",
+   "nature": "Bold",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    "Foul Play",
+    "Play Rough",
+    "Wish",
+    "Yawn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "move2",
+  "name": "Rotom-Heat（Psych Up）",
+  "src": "M-Cで一番多い型の、使われる回数が一番少ない技（Protect）を新しく覚えた技に替えた（決まりC）",
+  "set": {
+   "species": "Rotom-Heat",
+   "item": "Leftovers",
+   "ability": "Levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 7,
+    "spa": 13,
+    "spd": 7,
+    "spe": 7
+   },
+   "moves": [
+    "Nasty Plot",
+    "Overheat",
+    "Psych Up",
+    "Thunderbolt"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "move2",
+  "name": "Rotom-Wash（Psych Up）",
+  "src": "M-Cで一番多い型の、使われる回数が一番少ない技（Trick）を新しく覚えた技に替えた（決まりC）",
+  "set": {
+   "species": "Rotom-Wash",
+   "item": "Choice Scarf",
+   "ability": "Levitate",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Hydro Pump",
+    "Thunderbolt",
+    "Psych Up",
+    "Volt Switch"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "move2",
+  "name": "Hydreigon（Roost）",
+  "src": "M-Cで一番多い型の、使われる回数が一番少ない技（Draco Meteor）を新しく覚えた技に替えた（決まりC）",
+  "set": {
+   "species": "Hydreigon",
+   "item": "Choice Scarf",
+   "ability": "Levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Dark Pulse",
+    "Roost",
+    "Flamethrower",
+    "U-turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "move2",
+  "name": "Mawile（Psych Up）",
+  "src": "M-Cで一番多い型の、使われる回数が一番少ない技（Knock Off）を新しく覚えた技に替えた（決まりC）",
+  "set": {
+   "species": "Mawile",
+   "item": "Leftovers",
+   "ability": "Hyper Cutter",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 30,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 4
+   },
+   "moves": [
+    "Psych Up",
+    "Play Rough",
+    "Sucker Punch",
+    "Swords Dance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Mimikyu（Mirror Herb）",
+  "src": "前回の番号2で勝率上位（48.0%）（決まりD）",
+  "set": {
+   "species": "Mimikyu",
+   "item": "Mirror Herb",
+   "ability": "Disguise",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Play Rough",
+    "Shadow Sneak",
+    "Shadow Claw",
+    "Swords Dance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Basculegion（Mirror Herb）",
+  "src": "前回の番号2で勝率上位（46.0%）（決まりD）",
+  "set": {
+   "species": "Basculegion",
+   "item": "Mirror Herb",
+   "ability": "Adaptability",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 0,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    "Wave Crash",
+    "Last Respects",
+    "Flip Turn",
+    "Aqua Jet"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Cinderace（Adrenaline Orb）",
+  "src": "前回の番号2で勝率上位（49.3%）（決まりD）",
+  "set": {
+   "species": "Cinderace",
+   "item": "Adrenaline Orb",
+   "ability": "Libero",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Pyro Ball",
+    "High Jump Kick",
+    "Gunk Shot",
+    "Sucker Punch"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Mimikyu（Adrenaline Orb）",
+  "src": "前回の番号2で勝率上位（43.3%）（決まりD）",
+  "set": {
+   "species": "Mimikyu",
+   "item": "Adrenaline Orb",
+   "ability": "Disguise",
+   "nature": "Adamant",
+   "evs": {
+    "hp": 1,
+    "atk": 32,
+    "def": 1,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Play Rough",
+    "Shadow Sneak",
+    "Shadow Claw",
+    "Swords Dance"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Grumpig（Assault Vest）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Grumpig",
+   "item": "Assault Vest",
+   "ability": "Thick Fat",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Dazzling Gleam",
+    "Psyshock",
+    "Earth Power",
+    "Psychic"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Grumpig（Choice Scarf）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替え、素早さと攻撃（特攻）に振った（決まりA）",
+  "set": {
+   "species": "Grumpig",
+   "item": "Choice Scarf",
+   "ability": "Thick Fat",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Dazzling Gleam",
+    "Psyshock",
+    "Earth Power",
+    "Psychic"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Flygon（Assault Vest）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Flygon",
+   "item": "Assault Vest",
+   "ability": "Levitate",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "U-turn",
+    "Outrage",
+    "Stone Edge"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Flygon（Choice Scarf）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替え、素早さと攻撃（特攻）に振った（決まりA）",
+  "set": {
+   "species": "Flygon",
+   "item": "Choice Scarf",
+   "ability": "Levitate",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "U-turn",
+    "Outrage",
+    "Stone Edge"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Zangoose（Choice Band）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Zangoose",
+   "item": "Choice Band",
+   "ability": "Toxic Boost",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Quick Attack",
+    "Facade",
+    "Knock Off",
+    "Close Combat"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Zangoose（Assault Vest）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Zangoose",
+   "item": "Assault Vest",
+   "ability": "Toxic Boost",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Quick Attack",
+    "Facade",
+    "Knock Off",
+    "Close Combat"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Zangoose（Choice Scarf）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替え、素早さと攻撃（特攻）に振った（決まりA）",
+  "set": {
+   "species": "Zangoose",
+   "item": "Choice Scarf",
+   "ability": "Toxic Boost",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Quick Attack",
+    "Facade",
+    "Knock Off",
+    "Close Combat"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Seviper（Assault Vest）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Seviper",
+   "item": "Assault Vest",
+   "ability": "Infiltrator",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "Giga Drain",
+    "Gunk Shot",
+    "Flamethrower"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Seviper（Choice Scarf）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替え、素早さと攻撃（特攻）に振った（決まりA）",
+  "set": {
+   "species": "Seviper",
+   "item": "Choice Scarf",
+   "ability": "Infiltrator",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "Giga Drain",
+    "Gunk Shot",
+    "Flamethrower"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Kecleon（Choice Band）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Kecleon",
+   "item": "Choice Band",
+   "ability": "Protean",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Drain Punch",
+    "Knock Off",
+    "Fake Out",
+    "Shadow Sneak"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Kecleon（Assault Vest）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Kecleon",
+   "item": "Assault Vest",
+   "ability": "Protean",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Drain Punch",
+    "Knock Off",
+    "Fake Out",
+    "Shadow Sneak"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Kecleon（Choice Scarf）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替え、素早さと攻撃（特攻）に振った（決まりA）",
+  "set": {
+   "species": "Kecleon",
+   "item": "Choice Scarf",
+   "ability": "Protean",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Drain Punch",
+    "Knock Off",
+    "Fake Out",
+    "Shadow Sneak"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Latios（Assault Vest）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Latios",
+   "item": "Assault Vest",
+   "ability": "Levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Psyshock",
+    "Draco Meteor",
+    "Aura Sphere",
+    "Flip Turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Latios（Choice Scarf）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替え、素早さと攻撃（特攻）に振った（決まりA）",
+  "set": {
+   "species": "Latios",
+   "item": "Choice Scarf",
+   "ability": "Levitate",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Psyshock",
+    "Draco Meteor",
+    "Aura Sphere",
+    "Flip Turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Porygon-Z（Assault Vest）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Porygon-Z",
+   "item": "Assault Vest",
+   "ability": "Adaptability",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Ice Beam",
+    "Tri Attack",
+    "Shadow Ball",
+    "Thunderbolt"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Porygon-Z（Choice Scarf）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替え、素早さと攻撃（特攻）に振った（決まりA）",
+  "set": {
+   "species": "Porygon-Z",
+   "item": "Choice Scarf",
+   "ability": "Adaptability",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Ice Beam",
+    "Tri Attack",
+    "Shadow Ball",
+    "Thunderbolt"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Heatran（Choice Specs）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Heatran",
+   "item": "Choice Specs",
+   "ability": "Flash Fire",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Heavy Slam",
+    "Magma Storm",
+    "Earth Power",
+    "Lava Plume"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Heatran（Assault Vest）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Heatran",
+   "item": "Assault Vest",
+   "ability": "Flash Fire",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Heavy Slam",
+    "Magma Storm",
+    "Earth Power",
+    "Lava Plume"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Heatran（Choice Scarf）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替え、素早さと攻撃（特攻）に振った（決まりA）",
+  "set": {
+   "species": "Heatran",
+   "item": "Choice Scarf",
+   "ability": "Flash Fire",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Heavy Slam",
+    "Magma Storm",
+    "Earth Power",
+    "Lava Plume"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Cryogonal（Choice Specs）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Cryogonal",
+   "item": "Choice Specs",
+   "ability": "Levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Freeze-Dry",
+    "Flash Cannon",
+    "Rapid Spin",
+    "Ice Beam"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Cryogonal（Assault Vest）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Cryogonal",
+   "item": "Assault Vest",
+   "ability": "Levitate",
+   "nature": "Modest",
+   "evs": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    "Freeze-Dry",
+    "Flash Cannon",
+    "Rapid Spin",
+    "Ice Beam"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Cryogonal（Choice Scarf）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替え、素早さと攻撃（特攻）に振った（決まりA）",
+  "set": {
+   "species": "Cryogonal",
+   "item": "Choice Scarf",
+   "ability": "Levitate",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Freeze-Dry",
+    "Flash Cannon",
+    "Rapid Spin",
+    "Ice Beam"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Cobalion（Choice Band）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Cobalion",
+   "item": "Choice Band",
+   "ability": "Justified",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Close Combat",
+    "Iron Head",
+    "Stone Edge",
+    "Aura Sphere"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Cobalion（Assault Vest）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Cobalion",
+   "item": "Assault Vest",
+   "ability": "Justified",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Close Combat",
+    "Iron Head",
+    "Stone Edge",
+    "Aura Sphere"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Cobalion（Choice Scarf）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替え、素早さと攻撃（特攻）に振った（決まりA）",
+  "set": {
+   "species": "Cobalion",
+   "item": "Choice Scarf",
+   "ability": "Justified",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Close Combat",
+    "Iron Head",
+    "Stone Edge",
+    "Aura Sphere"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Terrakion（Assault Vest）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Terrakion",
+   "item": "Assault Vest",
+   "ability": "Justified",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "Stone Edge",
+    "Close Combat",
+    "Quick Attack"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Terrakion（Choice Scarf）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替え、素早さと攻撃（特攻）に振った（決まりA）",
+  "set": {
+   "species": "Terrakion",
+   "item": "Choice Scarf",
+   "ability": "Justified",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Earthquake",
+    "Stone Edge",
+    "Close Combat",
+    "Quick Attack"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Greninja-Bond（Choice Specs）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Greninja-Bond",
+   "item": "Choice Specs",
+   "ability": "Battle Bond",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Ice Beam",
+    "Gunk Shot",
+    "Dark Pulse",
+    "Hydro Pump"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Greninja-Bond（Assault Vest）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Greninja-Bond",
+   "item": "Assault Vest",
+   "ability": "Battle Bond",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Ice Beam",
+    "Gunk Shot",
+    "Dark Pulse",
+    "Hydro Pump"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Greninja-Bond（Choice Scarf）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替え、素早さと攻撃（特攻）に振った（決まりA）",
+  "set": {
+   "species": "Greninja-Bond",
+   "item": "Choice Scarf",
+   "ability": "Battle Bond",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Ice Beam",
+    "Gunk Shot",
+    "Dark Pulse",
+    "Hydro Pump"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Regieleki（Assault Vest）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Regieleki",
+   "item": "Assault Vest",
+   "ability": "Transistor",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Volt Switch",
+    "Rapid Spin",
+    "Explosion",
+    "Thunderbolt"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Regieleki（Choice Scarf）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替え、素早さと攻撃（特攻）に振った（決まりA）",
+  "set": {
+   "species": "Regieleki",
+   "item": "Choice Scarf",
+   "ability": "Transistor",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Volt Switch",
+    "Rapid Spin",
+    "Explosion",
+    "Thunderbolt"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Regidrago（Choice Band）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Regidrago",
+   "item": "Choice Band",
+   "ability": "Dragon's Maw",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Outrage",
+    "Earthquake",
+    "Draco Meteor",
+    "Dragon Claw"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Regidrago（Assault Vest）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Regidrago",
+   "item": "Assault Vest",
+   "ability": "Dragon's Maw",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Outrage",
+    "Earthquake",
+    "Draco Meteor",
+    "Dragon Claw"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Regidrago（Choice Scarf）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替え、素早さと攻撃（特攻）に振った（決まりA）",
+  "set": {
+   "species": "Regidrago",
+   "item": "Choice Scarf",
+   "ability": "Dragon's Maw",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Outrage",
+    "Earthquake",
+    "Draco Meteor",
+    "Dragon Claw"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Grafaiai（Choice Band）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Grafaiai",
+   "item": "Choice Band",
+   "ability": "Poison Touch",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Super Fang",
+    "U-turn",
+    "Gunk Shot",
+    "Knock Off"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Grafaiai（Choice Scarf）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替え、素早さと攻撃（特攻）に振った（決まりA）",
+  "set": {
+   "species": "Grafaiai",
+   "item": "Choice Scarf",
+   "ability": "Poison Touch",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Super Fang",
+    "U-turn",
+    "Gunk Shot",
+    "Knock Off"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Flamigo（Assault Vest）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Flamigo",
+   "item": "Assault Vest",
+   "ability": "Scrappy",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Brave Bird",
+    "Throat Chop",
+    "Close Combat",
+    "U-turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Flamigo（Choice Scarf）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替え、素早さと攻撃（特攻）に振った（決まりA）",
+  "set": {
+   "species": "Flamigo",
+   "item": "Choice Scarf",
+   "ability": "Scrappy",
+   "nature": "Jolly",
+   "evs": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Brave Bird",
+    "Throat Chop",
+    "Close Combat",
+    "U-turn"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Tatsugiri（Choice Specs）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Tatsugiri",
+   "item": "Choice Specs",
+   "ability": "Storm Drain",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Rapid Spin",
+    "Surf",
+    "Draco Meteor",
+    "Hydro Pump"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Tatsugiri（Assault Vest）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替えた（決まりA）",
+  "set": {
+   "species": "Tatsugiri",
+   "item": "Assault Vest",
+   "ability": "Storm Drain",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Rapid Spin",
+    "Surf",
+    "Draco Meteor",
+    "Hydro Pump"
+   ],
+   "level": 50
+  }
+ },
+ {
+  "kind": "item2",
+  "name": "Tatsugiri（Choice Scarf）",
+  "src": "番号1の型をもとに、変化技を攻撃技に替え、素早さと攻撃（特攻）に振った（決まりA）",
+  "set": {
+   "species": "Tatsugiri",
+   "item": "Choice Scarf",
+   "ability": "Storm Drain",
+   "nature": "Timid",
+   "evs": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    "Rapid Spin",
+    "Surf",
+    "Draco Meteor",
+    "Hydro Pump"
+   ],
+   "level": 50
+  }
+ }
+]

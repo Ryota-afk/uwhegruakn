@@ -1,0 +1,3751 @@
+[
+ {
+  "mega": "Abomasnow-Mega",
+  "base": "Abomasnow",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Support",
+    "set": {
+     "species": "Abomasnow",
+     "item": "Abomasite",
+     "ability": "Snow Warning",
+     "nature": "Modest",
+     "evs": {
+      "hp": 32,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "gigadrain",
+      "auroraveil",
+      "iceshard",
+      "blizzard"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Absol-Mega",
+  "base": "Absol",
+  "used": 1,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 722,
+    "set": {
+     "species": "absol",
+     "item": "Absolite",
+     "ability": "justified",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 11,
+      "atk": 32,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 22
+     },
+     "moves": [
+      "shadowclaw",
+      "closecombat",
+      "suckerpunch",
+      "swordsdance"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Absol-Mega-Z",
+  "base": "Absol",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Setup Sweeper",
+    "set": {
+     "species": "Absol",
+     "item": "Absolite Z",
+     "ability": "Justified",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "closecombat",
+      "swordsdance",
+      "suckerpunch",
+      "shadowclaw"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Aerodactyl-Mega",
+  "base": "Aerodactyl",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Fast Attacker",
+    "set": {
+     "species": "Aerodactyl",
+     "item": "Aerodactylite",
+     "ability": "Unnerve",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "stoneedge",
+      "earthquake",
+      "dualwingbeat",
+      "stealthrock"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Aggron-Mega",
+  "base": "Aggron",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Attacker",
+    "set": {
+     "species": "Aggron",
+     "item": "Aggronite",
+     "ability": "Sturdy",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 32,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "thunderwave",
+      "bodypress",
+      "heavyslam",
+      "stealthrock"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Setup",
+    "set": {
+     "species": "Aggron",
+     "item": "Aggronite",
+     "ability": "Sturdy",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 32,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "heavyslam",
+      "irondefense",
+      "bodypress",
+      "thunderwave"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Alakazam-Mega",
+  "base": "Alakazam",
+  "used": 1,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 645,
+    "set": {
+     "species": "alakazam",
+     "item": "Alakazite",
+     "ability": "magicguard",
+     "nature": "Timid",
+     "evs": {
+      "hp": 13,
+      "atk": 0,
+      "def": 0,
+      "spa": 26,
+      "spd": 1,
+      "spe": 26
+     },
+     "moves": [
+      "expandingforce",
+      "focusblast",
+      "shadowball",
+      "nastyplot"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Altaria-Mega",
+  "base": "Altaria",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Setup Sweeper",
+    "set": {
+     "species": "Altaria",
+     "item": "Altarianite",
+     "ability": "Natural Cure",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "earthquake",
+      "dragondance",
+      "roost",
+      "bodyslam"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Ampharos-Mega",
+  "base": "Ampharos",
+  "used": 1,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 716,
+    "set": {
+     "species": "ampharos",
+     "item": "Ampharosite",
+     "ability": "static",
+     "nature": "Quiet",
+     "evs": {
+      "hp": 32,
+      "atk": 0,
+      "def": 2,
+      "spa": 32,
+      "spd": 0,
+      "spe": 0
+     },
+     "moves": [
+      "thunderbolt",
+      "dragonpulse",
+      "focusblast",
+      "powergem"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Audino-Mega",
+  "base": "Audino",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Support",
+    "set": {
+     "species": "Audino",
+     "item": "Audinite",
+     "ability": "Regenerator",
+     "nature": "Modest",
+     "evs": {
+      "hp": 32,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "protect",
+      "calmmind",
+      "wish",
+      "dazzlinggleam"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Banette-Mega",
+  "base": "Banette",
+  "used": 2,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 127,
+    "set": {
+     "species": "banette",
+     "item": "Banettite",
+     "ability": "frisk",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 26,
+      "atk": 30,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 10
+     },
+     "moves": [
+      "poltergeist",
+      "shadowsneak",
+      "taunt",
+      "destinybond"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Barbaracle-Mega",
+  "base": "Barbaracle",
+  "used": 1,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 146,
+    "set": {
+     "species": "barbaracle",
+     "item": "Barbaracite",
+     "ability": "toughclaws",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 30,
+      "atk": 16,
+      "def": 0,
+      "spa": 0,
+      "spd": 1,
+      "spe": 19
+     },
+     "moves": [
+      "closecombat",
+      "rockblast",
+      "earthquake",
+      "shellsmash"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Baxcalibur-Mega",
+  "base": "Baxcalibur",
+  "used": 6,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 4,
+    "set": {
+     "species": "baxcalibur",
+     "item": "Baxcalibrite",
+     "ability": "thermalexchange",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 17,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 17
+     },
+     "moves": [
+      "iciclecrash",
+      "iceshard",
+      "earthquake",
+      "swordsdance"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 144,
+    "set": {
+     "species": "baxcalibur",
+     "item": "Baxcalibrite",
+     "ability": "thermalexchange",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 23,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 1,
+      "spe": 10
+     },
+     "moves": [
+      "iceshard",
+      "iciclecrash",
+      "glaiverush",
+      "thunderfang"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Beedrill-Mega",
+  "base": "Beedrill",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Fast Attacker",
+    "set": {
+     "species": "Beedrill",
+     "item": "Beedrillite",
+     "ability": "Swarm",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "poisonjab",
+      "drillrun",
+      "knockoff",
+      "uturn"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Setup Sweeper",
+    "set": {
+     "species": "Beedrill",
+     "item": "Beedrillite",
+     "ability": "Swarm",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "swordsdance",
+      "lunge",
+      "poisonjab",
+      "knockoff"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Blastoise-Mega",
+  "base": "Blastoise",
+  "used": 8,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 118,
+    "set": {
+     "species": "blastoise",
+     "item": "Blastoisinite",
+     "ability": "raindish",
+     "nature": "Modest",
+     "evs": {
+      "hp": 5,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 29
+     },
+     "moves": [
+      "aurasphere",
+      "icebeam",
+      "darkpulse",
+      "shellsmash"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 149,
+    "set": {
+     "species": "blastoise",
+     "item": "Blastoisinite",
+     "ability": "raindish",
+     "nature": "Modest",
+     "evs": {
+      "hp": 15,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 19
+     },
+     "moves": [
+      "waterpulse",
+      "icebeam",
+      "terrainpulse",
+      "shellsmash"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Blaziken-Mega",
+  "base": "Blaziken",
+  "used": 9,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 77,
+    "set": {
+     "species": "blaziken",
+     "item": "Blazikenite",
+     "ability": "speedboost",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "flareblitz",
+      "closecombat",
+      "thunderpunch",
+      "swordsdance"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 645,
+    "set": {
+     "species": "blaziken",
+     "item": "Blazikenite",
+     "ability": "speedboost",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 8,
+      "atk": 32,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 25
+     },
+     "moves": [
+      "highjumpkick",
+      "flareblitz",
+      "rockslide",
+      "protect"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Camerupt-Mega",
+  "base": "Camerupt",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Attacker",
+    "set": {
+     "species": "Camerupt",
+     "item": "Cameruptite",
+     "ability": "Solid Rock",
+     "nature": "Modest",
+     "evs": {
+      "hp": 32,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "ancientpower",
+      "earthpower",
+      "stealthrock",
+      "fireblast"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Chandelure-Mega",
+  "base": "Chandelure",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Setup Sweeper",
+    "set": {
+     "species": "Chandelure",
+     "item": "Chandelurite",
+     "ability": "Flash Fire",
+     "nature": "Timid",
+     "evs": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "shadowball",
+      "fireblast",
+      "flamecharge",
+      "calmmind"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Charizard-Mega-X",
+  "base": "Charizard",
+  "used": 10,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 99,
+    "set": {
+     "species": "charizard",
+     "item": "Charizardite X",
+     "ability": "blaze",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "flareblitz",
+      "dragonclaw",
+      "thunderpunch",
+      "dragondance"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 578,
+    "set": {
+     "species": "charizard",
+     "item": "Charizardite X",
+     "ability": "blaze",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 30,
+      "atk": 6,
+      "def": 14,
+      "spa": 0,
+      "spd": 0,
+      "spe": 16
+     },
+     "moves": [
+      "dragonclaw",
+      "flamecharge",
+      "willowisp",
+      "roost"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Charizard-Mega-Y",
+  "base": "Charizard",
+  "used": 21,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 12,
+    "set": {
+     "species": "charizard",
+     "item": "Charizardite Y",
+     "ability": "blaze",
+     "nature": "Bold",
+     "evs": {
+      "hp": 32,
+      "atk": 0,
+      "def": 32,
+      "spa": 2,
+      "spd": 0,
+      "spe": 0
+     },
+     "moves": [
+      "flamethrower",
+      "solarbeam",
+      "willowisp",
+      "roost"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 22,
+    "set": {
+     "species": "charizard",
+     "item": "Charizardite Y",
+     "ability": "blaze",
+     "nature": "Modest",
+     "evs": {
+      "hp": 20,
+      "atk": 0,
+      "def": 13,
+      "spa": 1,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "weatherball",
+      "overheat",
+      "airslash",
+      "solarbeam"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Chesnaught-Mega",
+  "base": "Chesnaught",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Attacker",
+    "set": {
+     "species": "Chesnaught",
+     "item": "Chesnaughtite",
+     "ability": "Bulletproof",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 32,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "knockoff",
+      "bodypress",
+      "woodhammer",
+      "synthesis"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Chimecho-Mega",
+  "base": "Chimecho",
+  "used": 2,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 150,
+    "set": {
+     "species": "chimecho",
+     "item": "Chimechite",
+     "ability": "levitate",
+     "nature": "Bold",
+     "evs": {
+      "hp": 32,
+      "atk": 0,
+      "def": 21,
+      "spa": 5,
+      "spd": 0,
+      "spe": 8
+     },
+     "moves": [
+      "psychicnoise",
+      "boomburst",
+      "calmmind",
+      "recover"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 371,
+    "set": {
+     "species": "chimecho",
+     "item": "Chimechite",
+     "ability": "levitate",
+     "nature": "Modest",
+     "evs": {
+      "hp": 32,
+      "atk": 0,
+      "def": 21,
+      "spa": 0,
+      "spd": 1,
+      "spe": 12
+     },
+     "moves": [
+      "psyshock",
+      "boomburst",
+      "calmmind",
+      "recover"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Clefable-Mega",
+  "base": "Clefable",
+  "used": 9,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 50,
+    "set": {
+     "species": "clefable",
+     "item": "Clefablite",
+     "ability": "unaware",
+     "nature": "Bold",
+     "evs": {
+      "hp": 31,
+      "atk": 0,
+      "def": 27,
+      "spa": 0,
+      "spd": 8,
+      "spe": 0
+     },
+     "moves": [
+      "moonblast",
+      "batonpass",
+      "calmmind",
+      "moonlight"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 995,
+    "set": {
+     "species": "clefable",
+     "item": "Clefablite",
+     "ability": "unaware",
+     "nature": "Modest",
+     "evs": {
+      "hp": 31,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 11,
+      "spe": 24
+     },
+     "moves": [
+      "moonblast",
+      "flamethrower",
+      "stealthrock",
+      "thunderwave"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Crabominable-Mega",
+  "base": "Crabominable",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Setup",
+    "set": {
+     "species": "Crabominable",
+     "item": "Crabominite",
+     "ability": "Hyper Cutter",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 32,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "drainpunch",
+      "bulkup",
+      "machpunch",
+      "icehammer"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Delphox-Mega",
+  "base": "Delphox",
+  "used": 12,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 95,
+    "set": {
+     "species": "delphox",
+     "item": "Delphoxite",
+     "ability": "blaze",
+     "nature": "Timid",
+     "evs": {
+      "hp": 31,
+      "atk": 0,
+      "def": 31,
+      "spa": 0,
+      "spd": 0,
+      "spe": 4
+     },
+     "moves": [
+      "mysticalfire",
+      "psyshock",
+      "willowisp",
+      "encore"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 160,
+    "set": {
+     "species": "delphox",
+     "item": "Delphoxite",
+     "ability": "blaze",
+     "nature": "Timid",
+     "evs": {
+      "hp": 9,
+      "atk": 0,
+      "def": 0,
+      "spa": 28,
+      "spd": 0,
+      "spe": 29
+     },
+     "moves": [
+      "flamethrower",
+      "psychic",
+      "substitute",
+      "nastyplot"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Dragalge-Mega",
+  "base": "Dragalge",
+  "used": 2,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 544,
+    "set": {
+     "species": "dragalge",
+     "item": "Dragalgite",
+     "ability": "poisonpoint",
+     "nature": "Sassy",
+     "evs": {
+      "hp": 32,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 2,
+      "spe": 0
+     },
+     "moves": [
+      "focusblast",
+      "sludgebomb",
+      "haze",
+      "flipturn"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 822,
+    "set": {
+     "species": "dragalge",
+     "item": "Dragalgite",
+     "ability": "poisonpoint",
+     "nature": "Sassy",
+     "evs": {
+      "hp": 32,
+      "atk": 0,
+      "def": 27,
+      "spa": 0,
+      "spd": 7,
+      "spe": 0
+     },
+     "moves": [
+      "flipturn",
+      "toxicspikes",
+      "sludgebomb",
+      "dracometeor"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Dragonite-Mega",
+  "base": "Dragonite",
+  "used": 29,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 87,
+    "set": {
+     "species": "dragonite",
+     "item": "Dragoninite",
+     "ability": "multiscale",
+     "nature": "Timid",
+     "evs": {
+      "hp": 11,
+      "atk": 0,
+      "def": 1,
+      "spa": 32,
+      "spd": 0,
+      "spe": 22
+     },
+     "moves": [
+      "dragonpulse",
+      "thunderbolt",
+      "flamethrower",
+      "roost"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 120,
+    "set": {
+     "species": "dragonite",
+     "item": "Dragoninite",
+     "ability": "innerfocus",
+     "nature": "Quiet",
+     "evs": {
+      "hp": 25,
+      "atk": 0,
+      "def": 2,
+      "spa": 32,
+      "spd": 0,
+      "spe": 7
+     },
+     "moves": [
+      "airslash",
+      "icebeam",
+      "thunderbolt",
+      "earthquake"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Drampa-Mega",
+  "base": "Drampa",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Attacker",
+    "set": {
+     "species": "Drampa",
+     "item": "Drampanite",
+     "ability": "Berserk",
+     "nature": "Modest",
+     "evs": {
+      "hp": 32,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "roost",
+      "fireblast",
+      "hypervoice",
+      "dracometeor"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Eelektross-Mega",
+  "base": "Eelektross",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Setup",
+    "set": {
+     "species": "Eelektross",
+     "item": "Eelektrossite",
+     "ability": "Levitate",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 32,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "knockoff",
+      "drainpunch",
+      "supercellslam",
+      "coil"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Emboar-Mega",
+  "base": "Emboar",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Setup",
+    "set": {
+     "species": "Emboar",
+     "item": "Emboarite",
+     "ability": "Reckless",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 32,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "flareblitz",
+      "bulkup",
+      "drainpunch",
+      "flamecharge"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Excadrill-Mega",
+  "base": "Excadrill",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Setup",
+    "set": {
+     "species": "Excadrill",
+     "item": "Excadrite",
+     "ability": "Mold Breaker",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 32,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "ironhead",
+      "highhorsepower",
+      "rapidspin",
+      "swordsdance"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Falinks-Mega",
+  "base": "Falinks",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Setup Sweeper",
+    "set": {
+     "species": "Falinks",
+     "item": "Falinksite",
+     "ability": "Defiant",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "noretreat",
+      "closecombat",
+      "rockslide",
+      "knockoff"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Feraligatr-Mega",
+  "base": "Feraligatr",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Setup",
+    "set": {
+     "species": "Feraligatr",
+     "item": "Feraligite",
+     "ability": "Sheer Force",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 32,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "doubleedge",
+      "liquidation",
+      "dragondance",
+      "facade"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Setup Sweeper",
+    "set": {
+     "species": "Feraligatr",
+     "item": "Feraligite",
+     "ability": "Sheer Force",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "doubleedge",
+      "dragondance",
+      "liquidation",
+      "aquajet"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Floette-Mega",
+  "base": "Floette-Eternal",
+  "used": 30,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 32,
+    "set": {
+     "species": "Floette-Eternal",
+     "item": "Floettite",
+     "ability": "flowerveil",
+     "nature": "Modest",
+     "evs": {
+      "hp": 22,
+      "atk": 0,
+      "def": 0,
+      "spa": 15,
+      "spd": 0,
+      "spe": 29
+     },
+     "moves": [
+      "moonblast",
+      "lightofruin",
+      "psychic",
+      "trailblaze"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 95,
+    "set": {
+     "species": "Floette-Eternal",
+     "item": "Floettite",
+     "ability": "flowerveil",
+     "nature": "Timid",
+     "evs": {
+      "hp": 22,
+      "atk": 0,
+      "def": 11,
+      "spa": 1,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "moonblast",
+      "substitute",
+      "calmmind",
+      "synthesis"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Froslass-Mega",
+  "base": "Froslass",
+  "used": 2,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 666,
+    "set": {
+     "species": "froslass",
+     "item": "Froslassite",
+     "ability": "cursedbody",
+     "nature": "Timid",
+     "evs": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "blizzard",
+      "shadowball",
+      "thunderbolt",
+      "nastyplot"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Gallade-Mega",
+  "base": "Gallade",
+  "used": 1,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 127,
+    "set": {
+     "species": "gallade",
+     "item": "Galladite",
+     "ability": "sharpness",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "sacredsword",
+      "leafblade",
+      "tripleaxel",
+      "destinybond"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Garchomp-Mega",
+  "base": "Garchomp",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Fast Support",
+    "set": {
+     "species": "Garchomp",
+     "item": "Garchompite",
+     "ability": "Rough Skin",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "spikes",
+      "dracometeor",
+      "earthquake",
+      "stealthrock"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Setup Sweeper",
+    "set": {
+     "species": "Garchomp",
+     "item": "Garchompite",
+     "ability": "Rough Skin",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "outrage",
+      "scaleshot",
+      "swordsdance",
+      "earthquake"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Garchomp-Mega-Z",
+  "base": "Garchomp",
+  "used": 22,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 1,
+    "set": {
+     "species": "garchomp",
+     "item": "Garchompite Z",
+     "ability": "roughskin",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "scaleshot",
+      "earthquake",
+      "swordsdance",
+      "substitute"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 68,
+    "set": {
+     "species": "garchomp",
+     "item": "Garchompite Z",
+     "ability": "roughskin",
+     "nature": "Modest",
+     "evs": {
+      "hp": 32,
+      "atk": 0,
+      "def": 0,
+      "spa": 9,
+      "spd": 17,
+      "spe": 8
+     },
+     "moves": [
+      "dracometeor",
+      "poisonjab",
+      "flamethrower",
+      "stealthrock"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Gardevoir-Mega",
+  "base": "Gardevoir",
+  "used": 3,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 104,
+    "set": {
+     "species": "gardevoir",
+     "item": "Gardevoirite",
+     "ability": "trace",
+     "nature": "Modest",
+     "evs": {
+      "hp": 32,
+      "atk": 0,
+      "def": 26,
+      "spa": 0,
+      "spd": 3,
+      "spe": 5
+     },
+     "moves": [
+      "hypervoice",
+      "psychicnoise",
+      "mysticalfire",
+      "vacuumwave"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Gengar-Mega",
+  "base": "Gengar",
+  "used": 11,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 55,
+    "set": {
+     "species": "gengar",
+     "item": "Gengarite",
+     "ability": "cursedbody",
+     "nature": "Modest",
+     "evs": {
+      "hp": 14,
+      "atk": 0,
+      "def": 0,
+      "spa": 23,
+      "spd": 0,
+      "spe": 29
+     },
+     "moves": [
+      "shadowball",
+      "sludgewave",
+      "icywind",
+      "protect"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 278,
+    "set": {
+     "species": "gengar",
+     "item": "Gengarite",
+     "ability": "cursedbody",
+     "nature": "Timid",
+     "evs": {
+      "hp": 32,
+      "atk": 0,
+      "def": 0,
+      "spa": 2,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "hex",
+      "sludgebomb",
+      "willowisp",
+      "destinybond"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Glalie-Mega",
+  "base": "Glalie",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Fast Attacker",
+    "set": {
+     "species": "Glalie",
+     "item": "Glalitite",
+     "ability": "Inner Focus",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "explosion",
+      "earthquake",
+      "bodyslam",
+      "spikes"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Wallbreaker",
+    "set": {
+     "species": "Glalie",
+     "item": "Glalitite",
+     "ability": "Inner Focus",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 32,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "earthquake",
+      "freezedry",
+      "bodyslam",
+      "explosion"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Attacker",
+    "set": {
+     "species": "Glalie",
+     "item": "Glalitite",
+     "ability": "Inner Focus",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 32,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "iceshard",
+      "explosion",
+      "earthquake",
+      "bodyslam"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Glimmora-Mega",
+  "base": "Glimmora",
+  "used": 1,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 641,
+    "set": {
+     "species": "glimmora",
+     "item": "Glimmoranite",
+     "ability": "toxicdebris",
+     "nature": "Timid",
+     "evs": {
+      "hp": 1,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 1,
+      "spe": 32
+     },
+     "moves": [
+      "sludgewave",
+      "powergem",
+      "earthpower",
+      "energyball"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Golisopod-Mega",
+  "base": "Golisopod",
+  "used": 43,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 4,
+    "set": {
+     "species": "golisopod",
+     "item": "Golisopite",
+     "ability": "emergencyexit",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 31,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 3,
+      "spe": 0
+     },
+     "moves": [
+      "firstimpression",
+      "ironhead",
+      "closecombat",
+      "payback"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 12,
+    "set": {
+     "species": "golisopod",
+     "item": "Golisopite",
+     "ability": "emergencyexit",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 29,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 5
+     },
+     "moves": [
+      "leechlife",
+      "drillrun",
+      "suckerpunch",
+      "bulkup"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Golurk-Mega",
+  "base": "Golurk",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Fast Attacker",
+    "set": {
+     "species": "Golurk",
+     "item": "Golurkite",
+     "ability": "Iron Fist",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "headlongrush",
+      "stealthrock",
+      "stoneedge",
+      "poltergeist"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Greninja-Mega",
+  "base": "Greninja",
+  "used": 6,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 127,
+    "set": {
+     "species": "greninja",
+     "item": "Greninjite",
+     "ability": "protean",
+     "nature": "Modest",
+     "evs": {
+      "hp": 10,
+      "atk": 0,
+      "def": 0,
+      "spa": 28,
+      "spd": 0,
+      "spe": 28
+     },
+     "moves": [
+      "hydropump",
+      "sludgewave",
+      "grassknot",
+      "icebeam"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 143,
+    "set": {
+     "species": "greninja",
+     "item": "Greninjite",
+     "ability": "protean",
+     "nature": "Modest",
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 2,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "sludgewave",
+      "icebeam",
+      "darkpulse",
+      "watershuriken"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Gyarados-Mega",
+  "base": "Gyarados",
+  "used": 14,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 3,
+    "set": {
+     "species": "gyarados",
+     "item": "Gyaradosite",
+     "ability": "intimidate",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 7,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 27
+     },
+     "moves": [
+      "crunch",
+      "earthquake",
+      "dragondance",
+      "taunt"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 13,
+    "set": {
+     "species": "gyarados",
+     "item": "Gyaradosite",
+     "ability": "intimidate",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 17,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 17
+     },
+     "moves": [
+      "waterfall",
+      "dragondance",
+      "earthquake",
+      "icefang"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Hawlucha-Mega",
+  "base": "Hawlucha",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Setup",
+    "set": {
+     "species": "Hawlucha",
+     "item": "Hawluchanite",
+     "ability": "Limber",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 32,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "bravebird",
+      "bulkup",
+      "roost",
+      "drainpunch"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Setup Sweeper",
+    "set": {
+     "species": "Hawlucha",
+     "item": "Hawluchanite",
+     "ability": "Limber",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "bravebird",
+      "throatchop",
+      "swordsdance",
+      "closecombat"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Heracross-Mega",
+  "base": "Heracross",
+  "used": 2,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 139,
+    "set": {
+     "species": "heracross",
+     "item": "Heracronite",
+     "ability": "guts",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 28,
+      "atk": 9,
+      "def": 13,
+      "spa": 0,
+      "spd": 16,
+      "spe": 0
+     },
+     "moves": [
+      "closecombat",
+      "bulletseed",
+      "rockblast",
+      "earthquake"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Houndoom-Mega",
+  "base": "Houndoom",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Setup Sweeper",
+    "set": {
+     "species": "Houndoom",
+     "item": "Houndoominite",
+     "ability": "Flash Fire",
+     "nature": "Timid",
+     "evs": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "darkpulse",
+      "fireblast",
+      "sludgebomb",
+      "nastyplot"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Kangaskhan-Mega",
+  "base": "Kangaskhan",
+  "used": 1,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 285,
+    "set": {
+     "species": "kangaskhan",
+     "item": "Kangaskhanite",
+     "ability": "scrappy",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 25,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 1,
+      "spe": 7
+     },
+     "moves": [
+      "bodyslam",
+      "earthquake",
+      "icepunch",
+      "firepunch"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Lopunny-Mega",
+  "base": "Lopunny",
+  "used": 5,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 55,
+    "set": {
+     "species": "lopunny",
+     "item": "Lopunnite",
+     "ability": "limber",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 15,
+      "atk": 31,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 20
+     },
+     "moves": [
+      "fakeout",
+      "closecombat",
+      "icepunch",
+      "encore"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 172,
+    "set": {
+     "species": "lopunny",
+     "item": "Lopunnite",
+     "ability": "limber",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 15,
+      "atk": 32,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 18
+     },
+     "moves": [
+      "highjumpkick",
+      "gigaimpact",
+      "machpunch",
+      "fakeout"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Lucario-Mega",
+  "base": "Lucario",
+  "used": 13,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 37,
+    "set": {
+     "species": "lucario",
+     "item": "Lucarionite",
+     "ability": "innerfocus",
+     "nature": "Modest",
+     "evs": {
+      "hp": 10,
+      "atk": 0,
+      "def": 0,
+      "spa": 31,
+      "spd": 0,
+      "spe": 25
+     },
+     "moves": [
+      "aurasphere",
+      "steelbeam",
+      "darkpulse",
+      "vacuumwave"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 93,
+    "set": {
+     "species": "lucario",
+     "item": "Lucarionite",
+     "ability": "innerfocus",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "meteormash",
+      "closecombat",
+      "stoneedge",
+      "bulletpunch"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Lucario-Mega-Z",
+  "base": "Lucario",
+  "used": 28,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 1,
+    "set": {
+     "species": "lucario",
+     "item": "Lucarionite Z",
+     "ability": "innerfocus",
+     "nature": "Modest",
+     "evs": {
+      "hp": 30,
+      "atk": 0,
+      "def": 11,
+      "spa": 16,
+      "spd": 0,
+      "spe": 9
+     },
+     "moves": [
+      "aurasphere",
+      "steelbeam",
+      "darkpulse",
+      "vacuumwave"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 31,
+    "set": {
+     "species": "lucario",
+     "item": "Lucarionite Z",
+     "ability": "innerfocus",
+     "nature": "Modest",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "aurasphere",
+      "flashcannon",
+      "darkpulse",
+      "nastyplot"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Malamar-Mega",
+  "base": "Malamar",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Attacker",
+    "set": {
+     "species": "Malamar",
+     "item": "Malamarite",
+     "ability": "Contrary",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 32,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "knockoff",
+      "superpower",
+      "sleeptalk",
+      "rest"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Fast Attacker",
+    "set": {
+     "species": "Malamar",
+     "item": "Malamarite",
+     "ability": "Contrary",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "knockoff",
+      "superpower",
+      "poisonjab",
+      "zenheadbutt"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Manectric-Mega",
+  "base": "Manectric",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Fast Attacker",
+    "set": {
+     "species": "Manectric",
+     "item": "Manectite",
+     "ability": "Lightning Rod",
+     "nature": "Timid",
+     "evs": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "thunderbolt",
+      "thunderwave",
+      "overheat",
+      "voltswitch"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Mawile-Mega",
+  "base": "Mawile",
+  "used": 5,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 42,
+    "set": {
+     "species": "mawile",
+     "item": "Mawilite",
+     "ability": "intimidate",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 30,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 4
+     },
+     "moves": [
+      "suckerpunch",
+      "playrough",
+      "knockoff",
+      "swordsdance"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 987,
+    "set": {
+     "species": "mawile",
+     "item": "Mawilite",
+     "ability": "intimidate",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 32,
+      "atk": 30,
+      "def": 0,
+      "spa": 0,
+      "spd": 4,
+      "spe": 0
+     },
+     "moves": [
+      "playrough",
+      "ironhead",
+      "psychicfangs",
+      "firefang"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Medicham-Mega",
+  "base": "Medicham",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Fast Attacker",
+    "set": {
+     "species": "Medicham",
+     "item": "Medichamite",
+     "ability": "Pure Power",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "zenheadbutt",
+      "closecombat",
+      "bulletpunch",
+      "poisonjab"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Setup Sweeper",
+    "set": {
+     "species": "Medicham",
+     "item": "Medichamite",
+     "ability": "Pure Power",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "zenheadbutt",
+      "bulkup",
+      "drainpunch",
+      "trailblaze"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Meganium-Mega",
+  "base": "Meganium",
+  "used": 10,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 82,
+    "set": {
+     "species": "meganium",
+     "item": "Meganiumite",
+     "ability": "overgrow",
+     "nature": "Modest",
+     "evs": {
+      "hp": 20,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 14
+     },
+     "moves": [
+      "solarbeam",
+      "weatherball",
+      "earthpower",
+      "dazzlinggleam"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 785,
+    "set": {
+     "species": "meganium",
+     "item": "Meganiumite",
+     "ability": "leafguard",
+     "nature": "Modest",
+     "evs": {
+      "hp": 30,
+      "atk": 0,
+      "def": 18,
+      "spa": 15,
+      "spd": 0,
+      "spe": 3
+     },
+     "moves": [
+      "solarbeam",
+      "weatherball",
+      "substitute",
+      "synthesis"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Meowstic-M-Mega",
+  "base": "Meowstic",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Setup Sweeper",
+    "set": {
+     "species": "Meowstic",
+     "item": "Meowsticite",
+     "ability": "Prankster",
+     "nature": "Timid",
+     "evs": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "psyshock",
+      "nastyplot",
+      "alluringvoice",
+      "darkpulse"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Meowstic-F-Mega",
+  "base": "Meowstic-F",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Setup Sweeper",
+    "set": {
+     "species": "Meowstic-F",
+     "item": "Meowsticite",
+     "ability": "Competitive",
+     "nature": "Timid",
+     "evs": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "thunderbolt",
+      "psychic",
+      "alluringvoice",
+      "nastyplot"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Metagross-Mega",
+  "base": "Metagross",
+  "used": 21,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 13,
+    "set": {
+     "species": "metagross",
+     "item": "Metagrossite",
+     "ability": "clearbody",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 18,
+      "atk": 0,
+      "def": 20,
+      "spa": 0,
+      "spd": 0,
+      "spe": 28
+     },
+     "moves": [
+      "icepunch",
+      "bodypress",
+      "psychicfangs",
+      "irondefense"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 966,
+    "set": {
+     "species": "metagross",
+     "item": "Metagrossite",
+     "ability": "clearbody",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 10,
+      "atk": 24,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "meteormash",
+      "thunderpunch",
+      "earthquake",
+      "psychicnoise"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Pidgeot-Mega",
+  "base": "Pidgeot",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Attacker",
+    "set": {
+     "species": "Pidgeot",
+     "item": "Pidgeotite",
+     "ability": "Big Pecks",
+     "nature": "Modest",
+     "evs": {
+      "hp": 32,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "heatwave",
+      "hurricane",
+      "roost",
+      "uturn"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Pinsir-Mega",
+  "base": "Pinsir",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Setup",
+    "set": {
+     "species": "Pinsir",
+     "item": "Pinsirite",
+     "ability": "Moxie",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 32,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "closecombat",
+      "bodyslam",
+      "quickattack",
+      "swordsdance"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Setup Sweeper",
+    "set": {
+     "species": "Pinsir",
+     "item": "Pinsirite",
+     "ability": "Moxie",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "bodyslam",
+      "earthquake",
+      "swordsdance",
+      "quickattack"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Pyroar-Mega",
+  "base": "Pyroar",
+  "used": 2,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 149,
+    "set": {
+     "species": "pyroar",
+     "item": "Pyroarite",
+     "ability": "unnerve",
+     "nature": "Modest",
+     "evs": {
+      "hp": 0,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 2,
+      "spe": 32
+     },
+     "moves": [
+      "flamethrower",
+      "overheat",
+      "sunnyday",
+      "substitute"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 230,
+    "set": {
+     "species": "pyroar",
+     "item": "Pyroarite",
+     "ability": "Rivalry",
+     "nature": "Timid",
+     "evs": {
+      "hp": 22,
+      "atk": 0,
+      "def": 2,
+      "spa": 12,
+      "spd": 0,
+      "spe": 30
+     },
+     "moves": [
+      "flamethrower",
+      "sunnyday",
+      "willowisp",
+      "overheat"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Raichu-Mega-X",
+  "base": "Raichu",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Fast Attacker",
+    "set": {
+     "species": "Raichu",
+     "item": "Raichunite X",
+     "ability": "Lightning Rod",
+     "nature": "Timid",
+     "evs": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "surf",
+      "risingvoltage",
+      "knockoff",
+      "voltswitch"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Raichu-Mega-Y",
+  "base": "Raichu",
+  "used": 8,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 7,
+    "set": {
+     "species": "raichu",
+     "item": "Raichunite Y",
+     "ability": "lightningrod",
+     "nature": "Timid",
+     "evs": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "zapcannon",
+      "fakeout",
+      "focusblast",
+      "substitute"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 222,
+    "set": {
+     "species": "raichu",
+     "item": "Raichunite Y",
+     "ability": "lightningrod",
+     "nature": "Modest",
+     "evs": {
+      "hp": 8,
+      "atk": 0,
+      "def": 2,
+      "spa": 7,
+      "spd": 26,
+      "spe": 23
+     },
+     "moves": [
+      "zapcannon",
+      "focusblast",
+      "protect",
+      "encore"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Sableye-Mega",
+  "base": "Sableye",
+  "used": 1,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 817,
+    "set": {
+     "species": "sableye",
+     "item": "Sablenite",
+     "ability": "prankster",
+     "nature": "Impish",
+     "evs": {
+      "hp": 32,
+      "atk": 1,
+      "def": 20,
+      "spa": 0,
+      "spd": 13,
+      "spe": 0
+     },
+     "moves": [
+      "shadowsneak",
+      "poltergeist",
+      "recover",
+      "willowisp"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Salamence-Mega",
+  "base": "Salamence",
+  "used": 32,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 4,
+    "set": {
+     "species": "salamence",
+     "item": "Salamencite",
+     "ability": "intimidate",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 1,
+      "atk": 32,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "thrash",
+      "earthquake",
+      "dragondance",
+      "substitute"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 16,
+    "set": {
+     "species": "salamence",
+     "item": "Salamencite",
+     "ability": "intimidate",
+     "nature": "Naive",
+     "evs": {
+      "hp": 5,
+      "atk": 13,
+      "def": 3,
+      "spa": 20,
+      "spd": 0,
+      "spe": 25
+     },
+     "moves": [
+      "dracometeor",
+      "doubleedge",
+      "flamethrower",
+      "roost"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Sceptile-Mega",
+  "base": "Sceptile",
+  "used": 2,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 185,
+    "set": {
+     "species": "sceptile",
+     "item": "Sceptilite",
+     "ability": "overgrow",
+     "nature": "Timid",
+     "evs": {
+      "hp": 2,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "leafstorm",
+      "energyball",
+      "dragonpulse",
+      "earthpower"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 904,
+    "set": {
+     "species": "sceptile",
+     "item": "Sceptilite",
+     "ability": "overgrow",
+     "nature": "Modest",
+     "evs": {
+      "hp": 4,
+      "atk": 0,
+      "def": 1,
+      "spa": 32,
+      "spd": 0,
+      "spe": 29
+     },
+     "moves": [
+      "leafstorm",
+      "vacuumwave",
+      "dragonpulse",
+      "earthpower"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Scizor-Mega",
+  "base": "Scizor",
+  "used": 3,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 193,
+    "set": {
+     "species": "scizor",
+     "item": "Scizorite",
+     "ability": "technician",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 32,
+      "atk": 21,
+      "def": 13,
+      "spa": 0,
+      "spd": 0,
+      "spe": 0
+     },
+     "moves": [
+      "bulletpunch",
+      "uturn",
+      "roost",
+      "swordsdance"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 241,
+    "set": {
+     "species": "scizor",
+     "item": "Scizorite",
+     "ability": "technician",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 30,
+      "atk": 32,
+      "def": 1,
+      "spa": 0,
+      "spd": 1,
+      "spe": 2
+     },
+     "moves": [
+      "bulletpunch",
+      "knockoff",
+      "swordsdance",
+      "closecombat"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Scolipede-Mega",
+  "base": "Scolipede",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Fast Attacker",
+    "set": {
+     "species": "Scolipede",
+     "item": "Scolipite",
+     "ability": "Speed Boost",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "toxicspikes",
+      "spikes",
+      "earthquake",
+      "gunkshot"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Setup Sweeper",
+    "set": {
+     "species": "Scolipede",
+     "item": "Scolipite",
+     "ability": "Speed Boost",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "gunkshot",
+      "earthquake",
+      "swordsdance",
+      "leechlife"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Scovillain-Mega",
+  "base": "Scovillain",
+  "used": 8,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 51,
+    "set": {
+     "species": "scovillain",
+     "item": "Scovillainite",
+     "ability": "moody",
+     "nature": "Modest",
+     "evs": {
+      "hp": 31,
+      "atk": 0,
+      "def": 4,
+      "spa": 20,
+      "spd": 0,
+      "spe": 11
+     },
+     "moves": [
+      "gigadrain",
+      "leafstorm",
+      "protect",
+      "flamethrower"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 85,
+    "set": {
+     "species": "scovillain",
+     "item": "Scovillainite",
+     "ability": "insomnia",
+     "nature": "Bold",
+     "evs": {
+      "hp": 32,
+      "atk": 0,
+      "def": 27,
+      "spa": 0,
+      "spd": 0,
+      "spe": 7
+     },
+     "moves": [
+      "burningjealousy",
+      "gigadrain",
+      "protect",
+      "leechseed"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Scrafty-Mega",
+  "base": "Scrafty",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Setup Sweeper",
+    "set": {
+     "species": "Scrafty",
+     "item": "Scraftinite",
+     "ability": "Intimidate",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "dragondance",
+      "ironhead",
+      "drainpunch",
+      "knockoff"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Sharpedo-Mega",
+  "base": "Sharpedo",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Fast Attacker",
+    "set": {
+     "species": "Sharpedo",
+     "item": "Sharpedonite",
+     "ability": "Speed Boost",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 2,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "crunch",
+      "protect",
+      "psychicfangs",
+      "waterfall"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Skarmory-Mega",
+  "base": "Skarmory",
+  "used": 1,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 206,
+    "set": {
+     "species": "skarmory",
+     "item": "Skarmorite",
+     "ability": "weakarmor",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 9,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 25
+     },
+     "moves": [
+      "ironhead",
+      "bravebird",
+      "drillrun",
+      "rockslide"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Slowbro-Mega",
+  "base": "Slowbro",
+  "used": 2,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 544,
+    "set": {
+     "species": "slowbro",
+     "item": "Slowbronite",
+     "ability": "regenerator",
+     "nature": "Bold",
+     "evs": {
+      "hp": 31,
+      "atk": 0,
+      "def": 32,
+      "spa": 1,
+      "spd": 2,
+      "spe": 0
+     },
+     "moves": [
+      "slackoff",
+      "scald",
+      "bodypress",
+      "icebeam"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 641,
+    "set": {
+     "species": "slowbro",
+     "item": "Slowbronite",
+     "ability": "regenerator",
+     "nature": "Quiet",
+     "evs": {
+      "hp": 29,
+      "atk": 0,
+      "def": 0,
+      "spa": 32,
+      "spd": 5,
+      "spe": 0
+     },
+     "moves": [
+      "psychicnoise",
+      "flamethrower",
+      "icebeam",
+      "trickroom"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Staraptor-Mega",
+  "base": "Staraptor",
+  "used": 5,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 154,
+    "set": {
+     "species": "staraptor",
+     "item": "Staraptite",
+     "ability": "intimidate",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 27,
+      "atk": 7,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "closecombat",
+      "blazekick",
+      "featherdance",
+      "finalgambit"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 662,
+    "set": {
+     "species": "staraptor",
+     "item": "Staraptite",
+     "ability": "intimidate",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 31,
+      "atk": 3,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "roost",
+      "closecombat",
+      "bravebird",
+      "blazekick"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Starmie-Mega",
+  "base": "Starmie",
+  "used": 5,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 7,
+    "set": {
+     "species": "starmie",
+     "item": "Starminite",
+     "ability": "naturalcure",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 6,
+      "atk": 30,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 30
+     },
+     "moves": [
+      "liquidation",
+      "icespinner",
+      "aquajet",
+      "flipturn"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 24,
+    "set": {
+     "species": "starmie",
+     "item": "Starminite",
+     "ability": "naturalcure",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 8,
+      "atk": 25,
+      "def": 1,
+      "spa": 0,
+      "spd": 0,
+      "spe": 32
+     },
+     "moves": [
+      "aquajet",
+      "liquidation",
+      "flipturn",
+      "psychocut"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Steelix-Mega",
+  "base": "Steelix",
+  "used": 0,
+  "sets": [
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Attacker",
+    "set": {
+     "species": "Steelix",
+     "item": "Steelixite",
+     "ability": "Sturdy",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 32,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "earthquake",
+      "heavyslam",
+      "dragontail",
+      "stealthrock"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "ランダム対戦の型データ",
+    "role": "Bulky Setup",
+    "set": {
+     "species": "Steelix",
+     "item": "Steelixite",
+     "ability": "Sturdy",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 32,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 2
+     },
+     "moves": [
+      "bodypress",
+      "irondefense",
+      "heavyslam",
+      "rockpolish"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Swampert-Mega",
+  "base": "Swampert",
+  "used": 9,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 59,
+    "set": {
+     "species": "swampert",
+     "item": "Swampertite",
+     "ability": "torrent",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 0,
+      "atk": 32,
+      "def": 0,
+      "spa": 0,
+      "spd": 2,
+      "spe": 32
+     },
+     "moves": [
+      "wavecrash",
+      "earthquake",
+      "flipturn",
+      "icepunch"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 619,
+    "set": {
+     "species": "swampert",
+     "item": "Swampertite",
+     "ability": "torrent",
+     "nature": "Adamant",
+     "evs": {
+      "hp": 10,
+      "atk": 31,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 25
+     },
+     "moves": [
+      "wavecrash",
+      "earthquake",
+      "icepunch",
+      "bulkup"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Tyranitar-Mega",
+  "base": "Tyranitar",
+  "used": 1,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 212,
+    "set": {
+     "species": "tyranitar",
+     "item": "Tyranitarite",
+     "ability": "sandstream",
+     "nature": "Jolly",
+     "evs": {
+      "hp": 18,
+      "atk": 17,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 31
+     },
+     "moves": [
+      "stoneedge",
+      "knockoff",
+      "icepunch",
+      "dragondance"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Venusaur-Mega",
+  "base": "Venusaur",
+  "used": 3,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 3,
+    "set": {
+     "species": "venusaur",
+     "item": "Venusaurite",
+     "ability": "chlorophyll",
+     "nature": "Calm",
+     "evs": {
+      "hp": 32,
+      "atk": 0,
+      "def": 23,
+      "spa": 0,
+      "spd": 10,
+      "spe": 1
+     },
+     "moves": [
+      "sludgebomb",
+      "leechseed",
+      "earthpower",
+      "synthesis"
+     ],
+     "level": 50
+    }
+   },
+   {
+    "src": "上位構築（技が最も違う型）",
+    "rank": 823,
+    "set": {
+     "species": "venusaur",
+     "item": "Venusaurite",
+     "ability": "chlorophyll",
+     "nature": "Calm",
+     "evs": {
+      "hp": 30,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 20,
+      "spe": 16
+     },
+     "moves": [
+      "gigadrain",
+      "sludgebomb",
+      "earthpower",
+      "synthesis"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ },
+ {
+  "mega": "Victreebel-Mega",
+  "base": "Victreebel",
+  "used": 1,
+  "sets": [
+   {
+    "src": "上位構築",
+    "rank": 249,
+    "set": {
+     "species": "victreebel",
+     "item": "Victreebelite",
+     "ability": "chlorophyll",
+     "nature": "Modest",
+     "evs": {
+      "hp": 32,
+      "atk": 0,
+      "def": 0,
+      "spa": 28,
+      "spd": 0,
+      "spe": 6
+     },
+     "moves": [
+      "gigadrain",
+      "sludgebomb",
+      "encore",
+      "strengthsap"
+     ],
+     "level": 50
+    }
+   }
+  ]
+ }
+]
